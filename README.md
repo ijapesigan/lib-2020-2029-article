@@ -1,7 +1,7 @@
 lib-2020-2029-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-11-13
+2026-11-30 20:24:23
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -180,6 +180,16 @@ reactivity and change in well-being. *European Journal of Personality*,
 Campbell, H. (2024). Equivalence testing for linear regression.
 *Psychological Methods*, *29*(1), 88–98.
 <https://doi.org/10.1037/met0000596>
+
+</div>
+
+<div id="ref-Cerino-Schneider-Stone-etal-2022" class="csl-entry">
+
+Cerino, E. S., Schneider, S., Stone, A. A., Sliwinski, M. J., Mogle, J.,
+& Smyth, J. M. (2022). Little evidence for consistent initial elevation
+bias in self-reported momentary affect: A coordinated analysis of
+ecological momentary assessment studies. *Psychological Assessment*,
+*34*(5), 467–482. <https://doi.org/10.1037/pas0001108>
 
 </div>
 
