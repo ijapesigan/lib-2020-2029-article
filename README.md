@@ -1,7 +1,7 @@
 lib-2020-2029-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-04 04:11:52
+2026-12-06 03:18:43
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -108,6 +108,24 @@ Bakk, Z., & Kuha, J. (2021). Relating latent class membership to
 external variables: An overview. *British Journal of Mathematical and
 Statistical Psychology*, *74*(2), 340–362.
 <https://doi.org/10.1111/bmsp.12227>
+
+</div>
+
+<div id="ref-Beesley-Taylor-2021" class="csl-entry">
+
+Beesley, L. J., & Taylor, J. M. G. (2021). A stacked approach for
+chained equations multiple imputation incorporating the substantive
+model. *Biometrics*, *77*(4), 1342–1354.
+<https://doi.org/10.1111/biom.13372>
+
+</div>
+
+<div id="ref-Berk-Buja-Brown-etal-2021" class="csl-entry">
+
+Berk, R., Buja, A., Brown, L., George, E., Kuchibhotla, A. K., Su, W., &
+Zhao, L. (2021). Assumption lean regression. *The American
+Statistician*, *75*(1), 76–84.
+<https://doi.org/10.1080/00031305.2019.1592781>
 
 </div>
 
@@ -348,6 +366,22 @@ time. *Psychological Methods*, *30*(1), 174–202.
 
 </div>
 
+<div id="ref-Du-Bentler-2022" class="csl-entry">
+
+Du, H., & Bentler, P. M. (2022). Distributionally weighted least squares
+in structural equation modeling. *Psychological Methods*, *27*(4),
+519–540. <https://doi.org/10.1037/met0000388>
+
+</div>
+
+<div id="ref-Efron-2021" class="csl-entry">
+
+Efron, B. (2021). Resampling plans and the estimation of prediction
+error. *Stats*, *4*(4), 1091–1115.
+<https://doi.org/10.3390/stats4040063>
+
+</div>
+
 <div id="ref-Elmer-vanDuijn-Ram-etal-2025" class="csl-entry">
 
 <span class="nocase">Elmer, T., van Duijn, M. A. J., Ram, N., &
@@ -578,6 +612,15 @@ Behavioral Research*, *58*(4), 762–786.
 
 </div>
 
+<div id="ref-Holtmann-Koslowski-2025" class="csl-entry">
+
+Holtmann, J., & Koslowski, K. (2025). Modeling within-level latent
+interaction effects in multilevel vector-autoregressive models.
+*Behavior Research Methods*, *57*(10).
+<https://doi.org/10.3758/s13428-025-02694-3>
+
+</div>
+
 <div id="ref-Horstmann-Ziegler-2020" class="csl-entry">
 
 Horstmann, K. T., & Ziegler, M. (2020). Assessing personality states:
@@ -613,11 +656,31 @@ Reports*, *128*(3), 1861–1886.
 
 </div>
 
+<div id="ref-Ivkovic-Rajic-Stanojevic-2020" class="csl-entry">
+
+Ivković, I., Rajić, V., & Stanojević, J. (2020). Coverage probabilities
+of confidence intervals for the slope parameter of linear regression
+model when the error term is not normally distributed. *Communications
+in Statistics - Simulation and Computation*, *49*(1), 147–158.
+<https://doi.org/10.1080/03610918.2018.1476702>
+
+</div>
+
 <div id="ref-Jak-Cheung-2020" class="csl-entry">
 
 Jak, S., & Cheung, M. W.-L. (2020). Meta-analytic structural equation
 modeling with moderating effects on SEM parameters. *Psychological
 Methods*, *25*(4), 430–455. <https://doi.org/10.1037/met0000245>
+
+</div>
+
+<div id="ref-Jak-Li-Kolbe-etal-2021" class="csl-entry">
+
+<span class="nocase">Jak, S., Li, H., Kolbe, L., de Jonge, H., & Cheung,
+M. W.-L.</span> (2021). Meta-analytic structural equation modeling made
+easy: A tutorial and web application for one-stage MASEM. *Research
+Synthesis Methods*, *12*(5), 590–606.
+<https://doi.org/10.1002/jrsm.1498>
 
 </div>
 
@@ -666,6 +729,14 @@ Understanding the affective and mental health outcomes of meditation
 interventions: The role of individual differences in self-compassion.
 *Mindfulness*, *17*, 1497–1513.
 <https://doi.org/10.1007/s12671-026-02803-z>
+
+</div>
+
+<div id="ref-Lai-2021" class="csl-entry">
+
+Lai, M. H. C. (2021). Composite reliability of multilevel data: It’s
+about observed scores and construct meanings. *Psychological Methods*,
+*26*(1), 90–102. <https://doi.org/10.1037/met0000287>
 
 </div>
 
@@ -1236,6 +1307,14 @@ Research in Personality*, *110*, 104487.
 
 </div>
 
+<div id="ref-Robette-2021" class="csl-entry">
+
+Robette, N. (2021). *Trees and forests. Recursive partitioning as an
+alternative to parametric regression models in social sciences*.
+SocArXiv. <https://doi.org/10.31235/osf.io/z496a>
+
+</div>
+
 <div id="ref-Rousselet-Pernet-Wilcox-2021" class="csl-entry">
 
 Rousselet, G. A., Pernet, C. R., & Wilcox, R. R. (2021). The percentile
@@ -1349,6 +1428,15 @@ derived from intensive longitudinal data. *Behavior Research Methods*,
 
 </div>
 
+<div id="ref-Schouten-Vink-2021" class="csl-entry">
+
+Schouten, R. M., & Vink, G. (2021). The dance of the mechanisms: How
+observed information influences the validity of missingness assumptions.
+*Sociological Methods & Research*, *50*(3), 1243–1258.
+<https://doi.org/10.1177/0049124118799376>
+
+</div>
+
 <div id="ref-Shao-Ong-2026" class="csl-entry">
 
 Shao, S., & Ong, A. D. (2026). Seven challenges in affective inertia
@@ -1382,6 +1470,13 @@ Sun, R. W., Chang, F., Yang, W., Cheung, S. F., & Cheung, S.-H. (2026).
 standardization in structural equation models. *Multivariate Behavioral
 Research*, *61*(5), 961–966.
 <https://doi.org/10.1080/00273171.2026.2672692>
+
+</div>
+
+<div id="ref-Taraldsen-2023" class="csl-entry">
+
+Taraldsen, G. (2023). The confidence density for correlation. *Sankhya
+A*, *85*(1), 600–616. <https://doi.org/10.1007/s13171-021-00267-y>
 
 </div>
 
@@ -1422,6 +1517,16 @@ treatments. *Psychometrika*, *88*(4), 1466–1494.
 
 </div>
 
+<div id="ref-Valentine-Cheung-Smith-etal-2022" class="csl-entry">
+
+Valentine, J. C., Cheung, M. W.-L., Smith, E. J., Alexander, O., Hatton,
+J. M., Hong, R. Y., Huckaby, L. T., Patton, S. C., Pössel, P., & Seely,
+H. D. (2022). A primer on meta-analytic structural equation modeling:
+The case of depression. *Prevention Science*, *23*(3), 346–365.
+<https://doi.org/10.1007/s11121-021-01298-5>
+
+</div>
+
 <div id="ref-VanCappellen-Catalino-Fredrickson-2020" class="csl-entry">
 
 Van Cappellen, P., Catalino, L. I., & Fredrickson, B. L. (2020). A new
@@ -1448,6 +1553,16 @@ transdermal and breath alcohol concentration and influencing factors.
 regression coefficients and newly proposed estimators for $R^2$ in
 multiply imputed data. *Psychometrika*, *85*(1), 185–205.
 <https://doi.org/10.1007/s11336-020-09696-4>
+
+</div>
+
+<div id="ref-VanLissa-Gu-Mulder-etal-2021" class="csl-entry">
+
+Van Lissa, C. J., Gu, X., Mulder, J., Rosseel, Y., Van Zundert, C., &
+Hoijtink, H. (2021). Teacher’s corner: Evaluating informative hypotheses
+using the Bayes factor in structural equation models. *Structural
+Equation Modeling: A Multidisciplinary Journal*, *28*(2), 292–301.
+<https://doi.org/10.1080/10705511.2020.1745644>
 
 </div>
 
@@ -1492,6 +1607,14 @@ Wang, L., & Zhang, Q. (2020). Investigating the impact of the time
 interval selection on autoregressive mediation modeling: Result
 interpretations, effect reporting, and temporal designs. *Psychological
 Methods*, *25*(3), 271–291. <https://doi.org/10.1037/met0000235>
+
+</div>
+
+<div id="ref-Wang-Yu-Zhou-etal-2023" class="csl-entry">
+
+Wang, W., Yu, P., Zhou, Y., Tong, T., & Liu, Z. (2023). Equivalence of
+two least-squares estimators for indirect effects. *Current Psychology*,
+*42*(9), 7364–7375. <https://doi.org/10.1007/s12144-021-02034-6>
 
 </div>
 
