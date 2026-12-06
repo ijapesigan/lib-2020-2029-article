@@ -134,6 +134,34 @@
   publisher = {Wiley},
 }
 
+@Article{Beesley-Taylor-2021,
+  author = {Lauren J. Beesley and Jeremy M. G. Taylor},
+  date = {2021-12},
+  journaltitle = {Biometrics},
+  title = {A stacked approach for chained equations multiple imputation incorporating the substantive model},
+  doi = {10.1111/biom.13372},
+  issn = {1541-0420},
+  number = {4},
+  pages = {1342--1354},
+  volume = {77},
+  abstract = {Multiple imputation by chained equations (MICE) has emerged as a popular approach for handling missing data. A central challenge for applying MICE is determining how to incorporate outcome information into covariate imputation models, particularly for complicated outcomes. Often, we have a particular analysis model in mind, and we would like to ensure congeniality between the imputation and analysis models. We propose a novel strategy for directly incorporating the analysis model into the handling of missing data. In our proposed approach, multiple imputations of missing covariates are obtained without using outcome information. We then utilize the strategy of imputation stacking, where multiple imputations are stacked on top of each other to create a large data set. The analysis model is then incorporated through weights. Instead of applying Rubin's combining rules, we obtain parameter estimates by fitting a weighted version of the analysis model on the stacked data set. We propose a novel estimator for obtaining standard errors for this stacked and weighted analysis. Our estimator is based on the observed data information principle in Louis' work and can be applied for analyzing stacked multiple imputations more generally. Our approach for analyzing stacked multiple imputations is the first method that can be easily applied (using R package StackImpute) for a wide variety of standard analysis models and missing data settings.},
+  publisher = {Oxford University Press (OUP)},
+  annotation = {missing, missing-mi},
+}
+
+@Article{Berk-Buja-Brown-etal-2021,
+  author = {Richard Berk and Andreas Buja and Lawrence Brown and Edward George and Arun Kumar Kuchibhotla and Weijie Su and Linda Zhao},
+  date = {2021-01},
+  journaltitle = {The American Statistician},
+  title = {Assumption lean regression},
+  doi = {10.1080/00031305.2019.1592781},
+  issn = {1537-2731},
+  number = {1},
+  pages = {76--84},
+  volume = {75},
+  publisher = {Informa UK Limited},
+}
+
 @Article{Berli-Inauen-Stadler-etal-2021,
   author = {Corina Berli and Jennifer Inauen and Gertraud Stadler and Urte Scholz and Patrick E Shrout},
   date = {2021-05},
@@ -485,6 +513,35 @@
   publisher = {American Psychological Association (APA)},
 }
 
+@Article{Du-Bentler-2022,
+  author = {Han Du and Peter M. Bentler},
+  date = {2022-08},
+  journaltitle = {Psychological Methods},
+  title = {Distributionally weighted least squares in structural equation modeling},
+  doi = {10.1037/met0000388},
+  issn = {1082-989X},
+  number = {4},
+  pages = {519--540},
+  volume = {27},
+  abstract = {n real data analysis with structural equation modeling, data are unlikely to be exactly normally distributed. If we ignore the non-normality reality, the parameter estimates, standard error estimates, and model fit statistics from normal theory based methods such as maximum likelihood (ML) and normal theory based generalized least squares estimation (GLS) are unreliable. On the other hand, the asymptotically distribution free (ADF) estimator does not rely on any distribution assumption but cannot demonstrate its efficiency advantage with small and modest sample sizes. The methods which adopt misspecified loss functions including ridge GLS (RGLS) can provide better estimates and inferences than the normal theory based methods and the ADF estimator in some cases. We propose a distributionally weighted least squares (DLS) estimator, and expect that it can perform better than the existing generalized least squares, because it combines normal theory based and ADF based generalized least squares estimation. Computer simulation results suggest that model-implied covariance based DLS (DLSM) provided relatively accurate and efficient estimates in terms of RMSE. In addition, the empirical standard errors, the relative biases of standard error estimates, and the Type I error rates of the Jiang-Yuan rank adjusted model fit test statistic (TJY) in DLSM were competitive with the classical methods including ML, GLS, and RGLS. The performance of DLSM depends on its tuning parameter a. We illustrate how to implement DLSM and select the optimal a by a bootstrap procedure in a real data example. .},
+  publisher = {American Psychological Association (APA)},
+  annotation = {sem, sem-nonnormality},
+}
+
+@Article{Efron-2021,
+  author = {Bradley Efron},
+  date = {2021-12},
+  journaltitle = {Stats},
+  title = {Resampling plans and the estimation of prediction error},
+  doi = {10.3390/stats4040063},
+  issn = {2571-905X},
+  number = {4},
+  pages = {1091--1115},
+  volume = {4},
+  abstract = {This article was prepared for the Special Issue on Resampling methods for statistical inference of the 2020s. Modern algorithms such as random forests and deep learning are automatic machines for producing prediction rules from training data. Resampling plans have been the key technology for evaluating a rule's prediction accuracy. After a careful description of the measurement of prediction error the article discusses the advantages and disadvantages of the principal methods: cross-validation, the nonparametric bootstrap, covariance penalties (Mallows' Cp and the Akaike Information Criterion), and conformal inference. The emphasis is on a broad overview of a large subject, featuring examples, simulations, and a minimum of technical detail.},
+  publisher = {MDPI AG},
+}
+
 @Article{Elmer-vanDuijn-Ram-etal-2025,
   author = {Timon Elmer and Marijtje A. J. {van Duijn} and Nilam Ram and Laura F. Bringmann},
   date = {2025-12},
@@ -829,6 +886,19 @@
   publisher = {Informa UK Limited},
 }
 
+@Article{Holtmann-Koslowski-2025,
+  author = {Jana Holtmann and Kenneth Koslowski},
+  date = {2025-09},
+  journaltitle = {Behavior Research Methods},
+  title = {Modeling within-level latent interaction effects in multilevel vector-autoregressive models},
+  doi = {10.3758/s13428-025-02694-3},
+  issn = {1554-3528},
+  number = {10},
+  volume = {57},
+  abstract = {The study of time-dependent within-person dynamics has gained popularity in recent years through the use of multilevel (latent) time-series models. However, due to the complexity of the models, model applications are usually limited with respect to the inclusion of time-varying moderating factors on the longitudinal within-person relations between variables. That is, in common applications of multilevel time-series models, the within-person dynamics of constructs over time are regarded as being insensitive to changes in other time-varying factors or changes in contexts. We illustrate an extension of multilevel latent time-series models that incorporate latent interaction effects at the dynamic within-person level. We build on previous work that incorporated time-varying observed or latent moderator variables for the dynamic parameters in vector autoregressive models and provide a tutorial for the application of the models, implemented and estimated using Bayesian estimation via Markov chain Monte Carlo techniques. The models are illustrated by two empirical applications that investigate the temporal dynamics of negative affect, rumination, and mindful attention. The performance of different models with varying complexity is investigated via several simulation studies to provide recommendations regarding the models' applicability for applied researchers. Required sample sizes range between at least 25 time points for around 50 persons in the simplest fixed-effects models and at least 100 time points for at least 100 persons in random-effects factor models, depending on the expected effect sizes of the dynamic parameters.},
+  publisher = {Springer Science and Business Media LLC},
+}
+
 @Article{Horstmann-Ziegler-2020,
   author = {Kai T. Horstmann and Matthias Ziegler},
   date = {2020-12},
@@ -884,6 +954,20 @@
   publisher = {SAGE Publications},
 }
 
+@Article{Ivkovic-Rajic-Stanojevic-2020,
+  author = {Ivana Ivkovi{\'c} and Vesna Raji{\'c} and Jelena Stanojevi{\'c}},
+  date = {2020-01},
+  journaltitle = {Communications in Statistics - Simulation and Computation},
+  title = {Coverage probabilities of confidence intervals for the slope parameter of linear regression model when the error term is not normally distributed},
+  doi = {10.1080/03610918.2018.1476702},
+  issn = {0361-0918},
+  number = {1},
+  pages = {147--158},
+  volume = {49},
+  publisher = {Informa UK Limited},
+  annotation = {regression, standardized-regression},
+}
+
 @Article{Jak-Cheung-2020,
   author = {Suzanne Jak and Mike W.-L. Cheung},
   date = {2020-08},
@@ -896,6 +980,21 @@
   volume = {25},
   abstract = {Meta-analytic structural equation modeling (MASEM) is an increasingly popular meta-analytic technique that combines the strengths of meta-analysis and structural equation modeling. MASEM facilitates the evaluation of complete theoretical models (e.g., path models or factor analytic models), accounts for sampling covariance between effect sizes, and provides measures of overall fit of the hypothesized model on meta-analytic data. We propose a novel MASEM method, one-stage MASEM, which is better suitable to explain study-level heterogeneity than existing methods. One-stage MASEM allows researchers to incorporate continuous or categorical moderators into the MASEM, in which any parameter in the structural equation model (e.g., path coefficients and factor loadings) can be modeled by the moderator variable, while the method does not require complete data for the primary studies included in the meta-analysis. We illustrate the new method on two real data sets, evaluate its empirical performance via a computer simulation study, and provide user-friendly R-functions and annotated syntax to assist researchers in applying one-stage MASEM. We close the article by presenting several future research directions.},
   publisher = {American Psychological Association (APA)},
+}
+
+@Article{Jak-Li-Kolbe-etal-2021,
+  author = {Suzanne Jak and Hongli Li and Laura Kolbe and Hannelies {de Jonge} and Mike W.-L. Cheung},
+  date = {2021-09},
+  journaltitle = {Research Synthesis Methods},
+  title = {Meta-analytic structural equation modeling made easy: A tutorial and web application for one-stage {MASEM}},
+  doi = {10.1002/jrsm.1498},
+  issn = {1759-2887},
+  number = {5},
+  pages = {590--606},
+  volume = {12},
+  abstract = {Meta-analytic structural equation modeling (MASEM) refers to fitting structural equation models (SEMs) (such as path models or factor models) to meta-analytic data. Currently, fitting MASEMs may be challenging for researchers that are not accustomed to working with R software and packages. Therefore, we developed webMASEM; a web application for MASEM. This app implements the one-stage MASEM approach, and allows users to apply MASEM in a user-friendly way. The aim of this article is to provide a tutorial on one-stage MASEM and a practical guide to webMASEM. We will pay specific attention to how the data should be structured and prepared for webMASEM, because mistakes in this step may lead to faulty results without receiving an error message. The use of webMASEM is illustrated with an analysis of a meta-analytic path model in which the path coefficients are moderated by a study-level variable, a meta-analytic factor model in which the factor loadings are moderated by a study-level variable, and a meta-analytic panel model in which the effects are moderated by a study-level variable. All used datafiles and R scripts are available online.},
+  publisher = {Wiley},
+  annotation = {meta-analysis, meta-analysis-sem},
 }
 
 @Article{Kang-Jones-Armstrong-etal-2023,
@@ -962,6 +1061,21 @@
   pages = {1497--1513},
   volume = {17},
   abstract = {Meditation interventions can benefit emotional, social, and mental health, but their effects vary across individuals. This preregistered study tested whether baseline self-compassion moderated responses to mindfulness meditation and loving-kindness meditation. Data came from 217 adults who completed six weeks of meditation training and reported emotions, social connectedness, and depressive symptoms. Participants with lower initial self-compassion generally experienced larger reductions in guilt, shame, and depression and greater increases in social connectedness across the intervention. Increases in self-compassion mediated reductions in depression among participants who began with lower self-compassion. Baseline self-compassion did not consistently moderate associations between meditation on a specific day and that day's outcomes. The results suggest that people lower in self-compassion may derive especially strong longer-term benefits from meditation training.},
+}
+
+@Article{Lai-2021,
+  author = {Mark H. C. Lai},
+  date = {2021-02},
+  journaltitle = {Psychological Methods},
+  title = {Composite reliability of multilevel data: It's about observed scores and construct meanings},
+  doi = {10.1037/met0000287},
+  issn = {1082-989X},
+  number = {1},
+  pages = {90--102},
+  volume = {26},
+  abstract = {This article shows how the concept of reliability of composite scores, as defined in classical test theory, can be extended to the context of multilevel modeling. In particular, it discusses the contributions and limitations of the various level-specific reliability indices proposed by Geldhof, Preacher, and Zyphur (2014), denoted as $\tilde{\omega}_{b}$ and $\tilde{\omega}_{w}$ (and also $\tilde{\alpha}_{b}$ and $\tilde{\alpha}_{w}$). One major limitation of those indices is that they are quantities for latent, unobserved level-specific composite scores, and are not suitable for observed composites at different levels. As illustrated using simulated data in this article, $\tilde{\omega}_{b}$ can drastically overestimate the true reliability of between-level composite scores (i.e., observed cluster means). Another limitation is that the development of those indices did not consider the recent conceptual development on construct meanings in multilevel modeling (Stapleton \& Johnson, 2019; Stapleton, Yang, \& Hancock, 2016). To address the second limitation, this article defines reliability indices ($\omega$2l, $\omega$b, $\omega$w, $\alpha$2l, $\alpha$b, $\alpha$w) for three types of multilevel observed composite scores measuring various multilevel constructs: individual, configural, shared, and within-cluster. The article also shows how researchers can obtain sample point and interval estimates using the derived formulas and the provided R and Mplus code. In addition, a large-scale national data set was used to illustrate the proposed methods for estimating reliability for the three types of multilevel composite scores, and practical recommendations on when different indices should be reported are provided. .},
+  publisher = {American Psychological Association (APA)},
+  annotation = {multilevel, multilevel-reliability},
 }
 
 @Article{Lai-Hsiao-2022,
@@ -1781,6 +1895,16 @@
   publisher = {Elsevier BV},
 }
 
+@Unpublished{Robette-2021,
+  author = {Nicolas Robette},
+  date = {2021-02},
+  title = {Trees and forests. Recursive partitioning as an alternative to parametric regression models in social sciences},
+  doi = {10.31235/osf.io/z496a},
+  howpublished = {SocArXiv},
+  abstract = {Parametric regression models became the dominant tool of quantitative sociology. This dominance is not without its challenges and many criticisms have been expressed, both statistically and epistemologically. Still, the development of data mining, and then of machine learning, has led to the emergence of methodological approaches that make it possible to overcome most of the limitations of parametric regression models, for the various types of use that are of interest to the social sciences. We argue that recursive partitioning in particular may be highly vauable for social sciences. Indeed, this approach has a number of technical advantages over parametric regression and, above all, it is consistent with a conception of social determinations in terms of configurations of interdependent factors (and not of additions of independent factors). In a second step, we review a range of tools for interpreting the results obtained from recursive partitioning algorithms. Together, they form a very complete toolbox for the social sciences and show that recursive partitioning is no longer a black box as soon as the appropriate interpretative tools are mobilized. Finally, we illustrate the methods presented using sociological examples from the world of cinema. In doing so, we will show that these methods make it possible to deal with the different types of problems that arise in the social sciences when parametric regressions are usually used, in this case the study of structure effects and the ranking of explanatory factors.},
+  annotation = {machine-learning, machine-learning-trees},
+}
+
 @Article{Rousselet-Pernet-Wilcox-2021,
   author = {Guillaume A. Rousselet and Cyril R. Pernet and Rand R. Wilcox},
   date = {2021-01},
@@ -1946,6 +2070,21 @@
   publisher = {Springer Science and Business Media LLC},
 }
 
+@Article{Schouten-Vink-2021,
+  author = {Rianne Margaretha Schouten and Gerko Vink},
+  date = {2021-08},
+  journaltitle = {Sociological Methods \& Research},
+  title = {The dance of the mechanisms: How observed information influences the validity of missingness assumptions},
+  doi = {10.1177/0049124118799376},
+  issn = {0049-1241},
+  number = {3},
+  pages = {1243--1258},
+  volume = {50},
+  abstract = {Missing data in scientific research go hand in hand with assumptions about the nature of the missingness. When dealing with missing values, a set of beliefs has to be formulated about the extent to which the observed data may also hold for the missing parts of the data. It is vital that the validity of these missingness assumptions is verified, tested, and that assumptions are adjusted when necessary. In this article, we demonstrate how observed data structures could a priori indicate whether it is likely that our beliefs about the missingness can be trusted. To this end, we simulate complete data and generate missing values according several types of MCAR, MAR, and MNAR mechanisms. We demonstrate that in scenarios where the data correlations are either low or very substantial, strictly different mechanisms yield equivalent statistical inferences. In addition, we show that the choice of quantity of scientific interest together with the distribution of the nonresponse govern the validity of the missingness assumptions.},
+  publisher = {SAGE Publications},
+  annotation = {missing},
+}
+
 @Article{Shao-Ong-2026,
   author = {Sijing Shao and Anthony D. Ong},
   date = {2026-08},
@@ -1993,6 +2132,21 @@
   pages = {961--966},
   volume = {61},
   publisher = {Informa UK Limited},
+}
+
+@Article{Taraldsen-2023,
+  author = {Gunnar Taraldsen},
+  date = {2023-02},
+  journaltitle = {Sankhya A},
+  title = {The confidence density for correlation},
+  doi = {10.1007/s13171-021-00267-y},
+  issn = {0976-836X},
+  number = {1},
+  pages = {600--616},
+  volume = {85},
+  abstract = {Inference for correlation is central in statistics. From a Bayesian viewpoint, the final most complete outcome of inference for the correlation is the posterior distribution. An explicit formula for the posterior density for the correlation for the binormal is derived. This posterior is an optimal confidence distribution and corresponds to a standard objective prior. It coincides with the fiducial introduced by R.A. Fisher in 1930 in his first paper on fiducial inference. C.R. Rao derived an explicit elegant formula for this fiducial density, but the new formula using hypergeometric functions is better suited for numerical calculations. Several examples on real data are presented for illustration. A brief review of the connections between confidence distributions and Bayesian and fiducial inference is given in an Appendix.},
+  publisher = {Springer Science and Business Media LLC},
+  annotation = {correlation, correlation-fisher-z},
 }
 
 @Article{Tofighi-Kelley-2020a,
@@ -2051,6 +2205,21 @@
   publisher = {Springer Science and Business Media LLC},
 }
 
+@Article{Valentine-Cheung-Smith-etal-2022,
+  author = {Jeffrey C. Valentine and Mike W.-L. Cheung and Eric J. Smith and Olivia Alexander and Jessica M. Hatton and Ryan Y. Hong and Lucas T. Huckaby and Samantha C. Patton and Patrick P{\"o}ssel and Hayley D. Seely},
+  date = {2022-04},
+  journaltitle = {Prevention Science},
+  title = {A primer on meta-analytic structural equation modeling: The case of depression},
+  doi = {10.1007/s11121-021-01298-5},
+  issn = {1573-6695},
+  number = {3},
+  pages = {346--365},
+  volume = {23},
+  abstract = {In this paper, we show how the methods of systematic reviewing and meta-analysis can be used in conjunction with structural equation modeling to summarize the results of studies in a way that will facilitate the theory development and testing needed to advance prevention science. We begin with a high-level overview of the considerations that researchers need to address when using meta-analytic structural equation modeling (MASEM) and then discuss a research project that brings together theoretically important cognitive constructs related to depression to (a) show how these constructs are related, (b) test the direct and indirect effects of dysfunctional attitudes on depression, and (c) test the effects of study-level moderating variables. Our results suggest that the indirect effect of dysfunctional attitudes (via negative automatic thinking) on depression is two and a half times larger than the direct effect of dysfunctional attitudes on depression. Of the three study-level moderators tested, only sample recruitment method (clinical vs general vs mixed) yielded different patterns of results. The primary difference observed was that the dysfunctional attitudes $\to$ automatic thoughts path was less strong for clinical samples than it was for general and mixed samples. These results illustrate how MASEM can be used to compare theoretically derived models and predictions resulting in a richer understanding of both the empirical results and the theories underlying them.},
+  publisher = {Springer Science and Business Media LLC},
+  annotation = {meta-analysis, meta-analysis-sem},
+}
+
 @Article{VanCappellen-Catalino-Fredrickson-2020,
   author = {Patty {Van Cappellen} and Lahnna I. Catalino and Barbara L. Fredrickson},
   date = {2020-12},
@@ -2105,6 +2274,19 @@
   publisher = {Springer Science and Business Media LLC},
 }
 
+@Article{VanLissa-Gu-Mulder-etal-2021,
+  author = {Caspar J. {Van Lissa} and Xin Gu and Joris Mulder and Yves Rosseel and Camiel {Van Zundert} and Herbert Hoijtink},
+  date = {2021-03},
+  journaltitle = {Structural Equation Modeling: A Multidisciplinary Journal},
+  title = {Teacher's corner: Evaluating informative hypotheses using the {Bayes} factor in structural equation models},
+  doi = {10.1080/10705511.2020.1745644},
+  issn = {1532-8007},
+  number = {2},
+  pages = {292--301},
+  volume = {28},
+  publisher = {Informa UK Limited},
+}
+
 @Article{Vehtari-Gelman-Simpson-etal-2021,
   author = {Aki Vehtari and Andrew Gelman and Daniel Simpson and Bob Carpenter and Paul-Christian B{\"u}rkner},
   date = {2021-06},
@@ -2145,6 +2327,20 @@
   volume = {31},
   abstract = {In many areas of psychology, researchers are interested in studying whether intraindividual variability (IIV) is predictive of behavioral and health outcomes after controlling for the intraindividual mean. To the end, IIV indicators such as the observed intraindividual variance (OIVAR) or the observed intraindividual standard deviation (OISD) are often modeled as a predictor in regular regression analysis. However, OIVAR and OISD have been found to have a low-reliability problem, especially when the number of occasions is small. In this study, we analytically examined statistical features (mean and variance) of OIVAR and OISD. The results revealed that when measurement errors exist, regular regression can yield (a) more accurate results for the coefficient of intraindividual variance (IVAR) but (b) worse results for the coefficient of intraindividual standard deviation (ISD) when the number of occasions increases. Furthermore, we compared the performance of alternative modeling approaches, including the time-parceling, single indicator latent variable, and Bayesian variability modeling approaches, to that of regular regression for modeling IVAR or ISD as a predictor. Simulation results were consistent with the analytical results and further suggested that our proposed (a) time-parceling with bootstrapping and (b) Bayesian variability modeling approaches performed well and better than regression for modeling IVAR as a predictor. When measurement errors exist, only the proposed Bayesian variability modeling approach performed well for modeling ISD as a predictor. Implications of the results and recommendations were discussed.},
   publisher = {American Psychological Association (APA)},
+}
+
+@Article{Wang-Yu-Zhou-etal-2023,
+  author = {WenWu Wang and Ping Yu and Yuejin Zhou and Tiejun Tong and Zhonghua Liu},
+  date = {2023-03},
+  journaltitle = {Current Psychology},
+  title = {Equivalence of two least-squares estimators for indirect effects},
+  doi = {10.1007/s12144-021-02034-6},
+  issn = {1046-1310},
+  number = {9},
+  pages = {7364--7375},
+  volume = {42},
+  publisher = {Springer Science and Business Media LLC},
+  annotation = {mediation, mediation-jointtest},
 }
 
 @Article{Wang-Zhang-2020,
