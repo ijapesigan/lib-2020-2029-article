@@ -1,7 +1,7 @@
 lib-2020-2029-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-08 20:17:38
+2026-12-12 16:26:21
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -1434,6 +1434,15 @@ Schouten, R. M., & Vink, G. (2021). The dance of the mechanisms: How
 observed information influences the validity of missingness assumptions.
 *Sociological Methods & Research*, *50*(3), 1243–1258.
 <https://doi.org/10.1177/0049124118799376>
+
+</div>
+
+<div id="ref-Schurz-2024" class="csl-entry">
+
+Schurz, H. (2024). A brief review on stability investigations of
+numerical methods for systems of stochastic differential equations.
+*Networks and Heterogeneous Media*, *19*(1), 355–383.
+<https://doi.org/10.3934/nhm.2024016>
 
 </div>
 
