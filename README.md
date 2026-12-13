@@ -1,7 +1,7 @@
 lib-2020-2029-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-12 16:31:20
+2026-12-13 04:30:26
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -111,6 +111,16 @@ Statistical Psychology*, *74*(2), 340–362.
 
 </div>
 
+<div id="ref-BarKalifa-Bringmann-ZilchaMano-2024" class="csl-entry">
+
+Bar-Kalifa, E., Bringmann, L. F., & Zilcha-Mano, S. (2024). The role of
+affect dynamics as mechanisms of change in mental health interventions:
+Integrating applied and basic science. *Journal of Consulting and
+Clinical Psychology*, *92*(8), 445–453.
+<https://doi.org/10.1037/ccp0000905>
+
+</div>
+
 <div id="ref-Beesley-Taylor-2021" class="csl-entry">
 
 Beesley, L. J., & Taylor, J. M. G. (2021). A stacked approach for
@@ -136,6 +146,16 @@ Understanding between-person interventions with time-intensive
 longitudinal outcome data: Longitudinal mediation analyses. *Annals of
 Behavioral Medicine*, *55*(5), 476–488.
 <https://doi.org/10.1093/abm/kaaa066>
+
+</div>
+
+<div id="ref-Boele-Nelemans-Denissen-etal-2023" class="csl-entry">
+
+Boele, S., Nelemans, S. A., Denissen, J. J. A., Prinzie, P., Bülow, A.,
+& Keijsers, L. (2023). Testing transactional processes between parental
+support and adolescent depressive symptoms: From a daily to a biennial
+timescale. *Development and Psychopathology*, *35*(4), 1656–1670.
+<https://doi.org/10.1017/s0954579422000360>
 
 </div>
 
@@ -297,6 +317,19 @@ ecological momentary assessment. *Psychology of Addictive Behaviors*,
 
 </div>
 
+<div id="ref-DeCalheirosVelozo-Lafit-Viechtbauer-etal-2023"
+class="csl-entry">
+
+<span class="nocase">De Calheiros Velozo, J., Lafit, G., Viechtbauer,
+W., van Amelsvoort, T., Schruers, K. R. J., Marcelis, M. C., Goossens,
+L., Simons, C. J. P., Delespaul, P., Claes, S. J., Myin-Germeys, I., &
+Vaessen, T.</span> (2023). Delayed affective recovery to daily-life
+stressors signals a risk for depression. *Journal of Affective
+Disorders*, *320*(2023), 499–506.
+<https://doi.org/10.1016/j.jad.2022.09.136>
+
+</div>
+
 <div id="ref-Declercq-Jamshidi-FernandezCastilla-etal-2022"
 class="csl-entry">
 
@@ -314,6 +347,16 @@ Behavioral Research*, *57*(2-3), 298–317.
 Dedecker, J., Guedj, O., & Taupin, M.-L. (2025). Asymptotic confidence
 interval for $R^2$ in multiple linear regression. *Statistics*, *59*(1),
 1–36. <https://doi.org/10.1080/02331888.2024.2428978>
+
+</div>
+
+<div id="ref-Deer-Harrall-Glueck-etal-2025" class="csl-entry">
+
+Deer, L. K., Harrall, K. K., Glueck, D. H., Davis, E. P., Muller, K. E.,
+Dabelea, D., & Doom, J. R. (2025). Sensitive periods and other timing
+hypotheses in developmental psychopathology: A tutorial. *Development
+and Psychopathology*, *37*(4), 1721–1729.
+<https://doi.org/10.1017/s0954579424001299>
 
 </div>
 
@@ -409,6 +452,15 @@ affect dynamics and alcohol-related outcomes. *Substance Use & Misuse*,
 
 </div>
 
+<div id="ref-Fisher-Fatimah-Pidvirny-etal-2025" class="csl-entry">
+
+Fisher, H., Fatimah, H., Pidvirny, K., Brown, H., Balkind, E., Pastro,
+B., & Webb, C. A. (2025). Affect dynamics in adolescent depression: Are
+all equilibria worth returning to? *Emotion*, *25*(8), 1972–1981.
+<https://doi.org/10.1037/emo0001545>
+
+</div>
+
 <div id="ref-Fisher-Chow-Molenaar-etal-2022" class="csl-entry">
 
 Fisher, Z. F., Chow, S.-M., Molenaar, P. C. M., Fredrickson, B. L.,
@@ -490,6 +542,16 @@ stress on personality state expressions. *Communications Psychology*,
 
 </div>
 
+<div id="ref-Griffith-Hankin-2025" class="csl-entry">
+
+Griffith, J. M., & Hankin, B. L. (2025). Longitudinal coupling of
+emotional wellbeing in parent-adolescent dyads: Evaluating the role of
+daily life positive affect socialization processes. *Development and
+Psychopathology*, *37*(1), 342–360.
+<https://doi.org/10.1017/s0954579423001633>
+
+</div>
+
 <div id="ref-Groot-Kan-Jak-2024" class="csl-entry">
 
 Groot, L. J., Kan, K.-J., & Jak, S. (2024). Checking the inventory:
@@ -539,12 +601,31 @@ Psychology*, *21*(1), 379–405.
 
 </div>
 
+<div id="ref-Hamaker-Mulder-vanIJzendoorn-2020" class="csl-entry">
+
+<span class="nocase">Hamaker, E. L., Mulder, J. D., & van IJzendoorn, M.
+H.</span> (2020). Description, prediction and causation: Methodological
+challenges of studying child and adolescent development. *Developmental
+Cognitive Neuroscience*, *46*(2020), 100867.
+<https://doi.org/10.1016/j.dcn.2020.100867>
+
+</div>
+
 <div id="ref-Hamaker-Muthen-2020" class="csl-entry">
 
 Hamaker, E. L., & Muthén, B. (2020). The fixed versus random effects
 debate and how it relates to centering in multilevel modeling.
 *Psychological Methods*, *25*(3), 365–379.
 <https://doi.org/10.1037/met0000239>
+
+</div>
+
+<div id="ref-Handley-Duprey-Russotti-etal-2024" class="csl-entry">
+
+Handley, E. D., Duprey, E. B., Russotti, J., Levin, R. Y., & Warmingham,
+J. M. (2024). Person-centered methods to advance developmental
+psychopathology. *Development and Psychopathology*, *36*(5), 2285–2293.
+<https://doi.org/10.1017/s0954579424000282>
 
 </div>
 
@@ -591,6 +672,16 @@ continuous-time models: Compensating shorter time series with larger
 numbers of persons and vice versa. *Structural Equation Modeling: A
 Multidisciplinary Journal*, *28*(2), 229–236.
 <https://doi.org/10.1080/10705511.2020.1779069>
+
+</div>
+
+<div id="ref-Hinshaw-Porter-Ahmad-2024" class="csl-entry">
+
+Hinshaw, S. P., Porter, P. A., & Ahmad, S. I. (2024). Developmental
+psychopathology turns 50: Applying core principles to longitudinal
+investigation of ADHD in girls and efforts to reduce stigma and
+discrimination. *Development and Psychopathology*, *36*(5), 2570–2584.
+<https://doi.org/10.1017/s0954579424000981>
 
 </div>
 
@@ -722,6 +813,18 @@ Multidisciplinary Journal*, *27*(3), 396–413.
 
 </div>
 
+<div id="ref-Kuranova-Booij-MenneLothmann-etal-2020" class="csl-entry">
+
+<span class="nocase">Kuranova, A., Booij, S. H., Menne-Lothmann, C.,
+Decoster, J., van Winkel, R., Delespaul, P., De Hert, M., Derom, C.,
+Thiery, E., Rutten, B. P. F., Jacobs, N., van Os, J., Wigman, J. T. W.,
+& Wichers, M.</span> (2020). Measuring resilience prospectively as the
+speed of affect recovery in daily life: A complex systems perspective on
+mental health. *BMC Medicine*, *18*(1).
+<https://doi.org/10.1186/s12916-020-1500-9>
+
+</div>
+
 <div id="ref-Kury-Fredrickson-VanCappellen-etal-2026" class="csl-entry">
 
 Kury, M. B., Fredrickson, B. L., Van Cappellen, P., & Don, B. P. (2026).
@@ -846,6 +949,16 @@ multilevel vector autoregressive models in Stan, JAGS, and Mplus.
 
 </div>
 
+<div id="ref-Liu-Cole-Tran-etal-2024" class="csl-entry">
+
+Liu, Q., Cole, D., Tran, T., Quinn, M., McCauley, E., Diamond, G., &
+Garber, J. (2024). Intraindividual phenotyping of depression in
+high-risk youth: An application of a multilevel hidden Markov model.
+*Development and Psychopathology*, *36*(3), 1262–1271.
+<https://doi.org/10.1017/s0954579423000500>
+
+</div>
+
 <div id="ref-Liu-Kuppens-Bringmann-2021" class="csl-entry">
 
 Liu, S., Kuppens, P., & Bringmann, L. (2021). On the use of empirical
@@ -860,6 +973,17 @@ Liu, S., & Rhemtulla, M. (2022). Treating random effects as observed
 versus latent predictors: The bias-variance tradeoff in small samples.
 *British Journal of Mathematical and Statistical Psychology*, *75*(1),
 158–181. <https://doi.org/10.1111/bmsp.12253>
+
+</div>
+
+<div id="ref-Liu-Kwok-Chan-etal-2026" class="csl-entry">
+
+Liu, T. C. Y., Kwok, N. T.-K., Chan, S. S.-M., Mo, F. Y. M., Ching, E.
+W. K., Chau, S. W. H., Wong, O. W. H., Ma, S. L., Tsoi, K. K. F., Lai,
+K. Y. C., Leung, P. W. L., Hung, S. F., & So, S. H. (2026). Affective
+dynamics in adolescents with major depressive disorder and subthreshold
+depression: An experience sampling study. *Psychological Medicine*,
+*56*(2026). <https://doi.org/10.1017/s0033291726104346>
 
 </div>
 
@@ -918,6 +1042,15 @@ Rehm, J. (2021). What are the economic costs to society attributable to
 alcohol use? A systematic review and modelling study.
 *PharmacoEconomics*, *39*(7), 809–822.
 <https://doi.org/10.1007/s40273-021-01031-8>
+
+</div>
+
+<div id="ref-McKee-Russell-Mennis-etal-2020" class="csl-entry">
+
+McKee, K., Russell, M., Mennis, J., Mason, M., & Neale, M. (2020).
+Emotion regulation dynamics predict substance use in high-risk
+adolescents. *Addictive Behaviors*, *106*(2020), 106374.
+<https://doi.org/10.1016/j.addbeh.2020.106374>
 
 </div>
 
@@ -1001,6 +1134,15 @@ random intercepts (RI-LTA). *Psychological Methods*, *27*(1), 1–16.
 
 </div>
 
+<div id="ref-Myroniuk-Reitsema-deJonge-etal-2025" class="csl-entry">
+
+<span class="nocase">Myroniuk, S., Reitsema, A. M., de Jonge, P., &
+Jeronimus, B. F.</span> (2025). Childhood abuse and neglect and profiles
+of adult emotion dynamics. *Development and Psychopathology*, *37*(1),
+222–240. <https://doi.org/10.1017/s0954579423001530>
+
+</div>
+
 <div id="ref-Nestler-2021" class="csl-entry">
 
 Nestler, S. (2021). Modeling intraindividual variability in growth with
@@ -1046,6 +1188,23 @@ Multidisciplinary Journal*, *32*(3), 511–528.
 Ong, A. D., Dejonckheere, E., & Ram, N. (2025). Positive affect
 dynamics. *Current Directions in Psychological Science*, *34*(5),
 301–308. <https://doi.org/10.1177/09637214251339454>
+
+</div>
+
+<div id="ref-Ong-Leger-2022" class="csl-entry">
+
+Ong, A. D., & Leger, K. A. (2022). Advancing the study of resilience to
+daily stressors. *Perspectives on Psychological Science*, *17*(6),
+1591–1603. <https://doi.org/10.1177/17456916211071092>
+
+</div>
+
+<div id="ref-Ong-Wang-Fang-etal-2025" class="csl-entry">
+
+Ong, A. D., Wang, L., Fang, Y., Zhang, G., Joiner, R. J., Wilcox, K. T.,
+& Bergeman, C. S. (2025). Affect dynamics and depressive symptomatology:
+Revisiting the inertia–instability paradox. *Emotion*, *25*(4),
+1060–1064. <https://doi.org/10.1037/emo0001465>
 
 </div>
 
@@ -1209,6 +1368,15 @@ distributions to aid interpretation. *Methods in Ecology and Evolution*,
 
 </div>
 
+<div id="ref-Rackoff-Newman-2020" class="csl-entry">
+
+Rackoff, G. N., & Newman, M. G. (2020). Reduced positive affect on days
+with stress exposure predicts depression, anxiety disorders, and low
+trait positive affect 7 years later. *Journal of Abnormal Psychology*,
+*129*(8), 799–809. <https://doi.org/10.1037/abn0000639>
+
+</div>
+
 <div id="ref-RajhWeber-Huber-Arendasy-2025" class="csl-entry">
 
 Rajh-Weber, H., Huber, S. E., & Arendasy, M. (2025). A practice-oriented
@@ -1234,6 +1402,15 @@ Ray, L. A., Du, H., Grodin, E., Bujarski, S., Meredith, L., Ho, D.,
 Nieto, S., & Wassum, K. (2020). Capturing habitualness of drinking and
 smoking behavior in humans. *Drug and Alcohol Dependence*, *207*,
 107738. <https://doi.org/10.1016/j.drugalcdep.2019.107738>
+
+</div>
+
+<div id="ref-Reitsema-Jeronimus-vanDijk-etal-2022" class="csl-entry">
+
+<span class="nocase">Reitsema, A. M., Jeronimus, B. F., van Dijk, M., &
+de Jonge, P.</span> (2022). Emotion dynamics in children and
+adolescents: A meta-analytic and descriptive review. *Emotion*, *22*(2),
+374–396. <https://doi.org/10.1037/emo0000970>
 
 </div>
 
@@ -1472,6 +1649,16 @@ research. *Royal Society Open Science*, *13*(2).
 
 </div>
 
+<div id="ref-Somers-Luecken-McNeish-etal-2022" class="csl-entry">
+
+Somers, J. A., Luecken, L. J., McNeish, D., Lemery-Chalfant, K., &
+Spinrad, T. L. (2022). Second-by-second infant and mother emotion
+regulation and coregulation processes. *Development and
+Psychopathology*, *34*(5), 1887–1900.
+<https://doi.org/10.1017/s0954579421000389>
+
+</div>
+
 <div id="ref-Sun-Chang-Yang-etal-2026" class="csl-entry">
 
 Sun, R. W., Chang, F., Yang, W., Cheung, S. F., & Cheung, S.-H. (2026).
@@ -1627,6 +1814,15 @@ two least-squares estimators for indirect effects. *Current Psychology*,
 
 </div>
 
+<div id="ref-Wenzel-Rowland-Kubiak-2021" class="csl-entry">
+
+Wenzel, M., Rowland, Z., & Kubiak, T. (2021). Like clouds in a windy
+sky: Mindfulness training reduces negative affect reactivity in daily
+life in a randomized controlled trial. *Stress and Health*, *37*(2),
+232–242. <https://doi.org/10.1002/smi.2989>
+
+</div>
+
 <div id="ref-Wrzus-Luong-Wagner-etal-2021" class="csl-entry">
 
 Wrzus, C., Luong, G., Wagner, G. G., & Riediger, M. (2021). Longitudinal
@@ -1690,6 +1886,17 @@ motivations. *Substance Use & Misuse*, *55*(1), 156–166.
 Zhang, X., Muscatello, R., Jones, M., Corbett, B., & Vandekar, S.
 (2026). *Asymptotic distribution of robust effect size index*.
 <https://doi.org/10.48550/arXiv.2601.19004>
+
+</div>
+
+<div id="ref-Zietse-Keijsers-Hillegers-etal-2026" class="csl-entry">
+
+<span class="nocase">Zietse, J., Keijsers, L., Hillegers, M. H. J.,
+Vreeker, A., van Harmelen, A.-L., & de Vries, L. P.</span> (2026). Daily
+resilience: A systematic review of measures and associations with
+well-being and mental health in experience sampling studies.
+*Development and Psychopathology*, *38*(1), 130–155.
+<https://doi.org/10.1017/s0954579425000197>
 
 </div>
 
