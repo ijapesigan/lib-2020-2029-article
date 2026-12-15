@@ -134,6 +134,20 @@
   publisher = {Wiley},
 }
 
+@Article{Bansal-Deshpande-Sarawagi-2021,
+  author = {Parikshit Bansal and Prathamesh Deshpande and Sunita Sarawagi},
+  date = {2021-07},
+  journaltitle = {Proceedings of the VLDB Endowment},
+  title = {Missing value imputation on multidimensional time series},
+  doi = {10.14778/3476249.3476300},
+  issn = {2150-8097},
+  number = {11},
+  pages = {2533--2545},
+  volume = {14},
+  abstract = {We present DeepMVI, a deep learning method for missing value imputation in multidimensional time-series datasets. Missing values are commonplace in decision support platforms that aggregate data over long time stretches from disparate sources, whereas reliable data analytics calls for careful handling of missing data. One strategy is imputing the missing values, and a wide variety of algorithms exist spanning simple interpolation, matrix factorization methods like SVD, statistical models like Kalman filters, and recent deep learning methods. We show that often these provide worse results on aggregate analytics compared to just excluding the missing data. DeepMVI expresses the distribution of each missing value conditioned on coarse and fine-grained signals along a time series, and signals from correlated series at the same time. Instead of resorting to linearity assumptions of conventional matrix factorization methods, DeepMVI harnesses a flexible deep network to extract and combine these signals in an end-to-end manner. To prevent over-fitting with high-capacity neural networks, we design a robust parameter training with labeled data created using synthetic missing blocks around available indices. Our neural network uses a modular design with a novel temporal transformer with convolutional features, and kernel regression with learned embeddings. Experiments across ten real datasets, five different missing scenarios, comparing seven conventional and three deep learning methods show that DeepMVI is significantly more accurate, reducing error by more than 50\% in more than half the cases, compared to the best existing method. Although slower than simpler matrix factorization methods, we justify the increased time overheads by showing that DeepMVI provides significantly more accurate imputation that finally impacts quality of downstream analytics.},
+  publisher = {Association for Computing Machinery (ACM)},
+}
+
 @Article{BarKalifa-Bringmann-ZilchaMano-2024,
   author = {Eran Bar-Kalifa and Laura F. Bringmann and Sigal Zilcha-Mano},
   date = {2024-08},
@@ -329,6 +343,20 @@
   volume = {56},
   abstract = {Head movement is an important but often overlooked component of emotion and social interaction. Examination of regularity and differences in head movements of infant-mother dyads over time and across dyads can shed light on whether and how mothers and infants alter their dynamics over the course of an interaction to adapt to each others. One way to study these emergent differences in dynamics is to allow parameters that govern the patterns of interactions to change over time, and according to person- and dyad-specific characteristics. Using two estimation approaches to implement variations of a vector-autoregressive model with time-varying coefficients, we investigated the dynamics of automatically-tracked head movements in mothers and infants during the Face-Face/Still-Face Procedure (SFP) with 24 infant-mother dyads. The first approach requires specification of a confirmatory model for the time-varying parameters as part of a state-space model, whereas the second approach handles the time-varying parameters in a semi-parametric (``mostly'' model-free) fashion within a generalized additive modeling framework. Results suggested that infant-mother head movement dynamics varied in time both within and across episodes of the SFP, and varied based on infants' subsequently-assessed attachment security. Code for implementing the time-varying vector-autoregressive model using two R packages, dynr and mgcv, is provided.},
   publisher = {Informa UK Limited},
+}
+
+@Article{Chen-Hunter-Chow-2026,
+  author = {Meng Chen and Michael D. Hunter and Sy-Miin Chow},
+  date = {2026-05},
+  journaltitle = {British Journal of Mathematical and Statistical Psychology},
+  title = {Detecting critical change in dynamics through outlier detection with time-varying parameters},
+  doi = {10.1111/bmsp.70010},
+  issn = {2044-8317},
+  number = {2},
+  pages = {237--262},
+  volume = {79},
+  abstract = {Intensive longitudinal data are often found to be non-stationary, namely, showing changes in statistical properties, such as means and variance-covariance structures, over time. One way to accommodate non-stationarity is to specify key parameters that show over-time changes as time-varying parameters (TVPs). However, the nature and dynamics of TVPs may themselves be heterogeneous across time, contexts, developmental stages, individuals and as related to other biopsychosocial-cultural influences. We propose an outlier detection method designed to facilitate the detection of critical shifts in any differentiable linear and non-linear dynamic functions, including dynamic functions for TVPs. This approach can be readily applied to various data scenarios, including single-subject and multisubject, univariate and multivariate processes, as well as with and without latent variables. We demonstrate the utility and performance of this approach with three sets of simulation studies and an empirical illustration using facial electromyography data from a laboratory emotion induction study.},
+  publisher = {Wiley},
 }
 
 @Article{Chen-Pustejovsky-2024,
@@ -609,6 +637,20 @@
   pages = {1345--1363},
   volume = {30},
   abstract = {The depth of information collected in participants' daily lives with active (e.g., experience sampling surveys) and passive (e.g., smartphone sensors) ambulatory measurement methods is immense. When measuring participants' behaviors in daily life, the timing of particular events---such as social interactions---is often recorded. These data facilitate the investigation of new types of research questions about the timing of those events, including whether individuals' affective state is associated with the rate of social interactions (binary event occurrence) and what types of social interactions are likely to occur (multicategory event occurrences, e.g., interactions with friends or family). Although survival analysis methods have been used to analyze time-to-event data in longitudinal settings for several decades, these methods have not yet been incorporated into ambulatory assessment research. This article illustrates how multilevel and multistate survival analysis methods can be used to model the social interaction dynamics captured in intensive longitudinal data, specifically \textit{when individuals exhibit particular categories of behavior}. We provide an introduction to these models and a tutorial on how the timing and type of social interactions can be modeled using the R statistical programming language. Using event-contingent reports ($N = 150$, $N_{\mathrm{events}} = 64,112$) obtained in an ambulatory study of interpersonal interactions, we further exemplify an empirical application case. In sum, this article demonstrates how survival models can advance the understanding of (social interaction) dynamics that unfold in daily life.},
+  publisher = {American Psychological Association (APA)},
+}
+
+@Article{Enders-2025,
+  author = {Craig K. Enders},
+  date = {2025-04},
+  journaltitle = {Psychological Methods},
+  title = {Missing data: An update on the state of the art},
+  doi = {10.1037/met0000563},
+  issn = {1082-989X},
+  number = {2},
+  pages = {322--339},
+  volume = {30},
+  abstract = {The year 2022 is the 20th anniversary of Joseph Schafer and John Graham's paper titled ``Missing data: Our view of the state of the art,'' currently the most highly cited paper in the history of Psychological Methods. Much has changed since 2002, as missing data methodologies have continually evolved and improved; the range of applications that are possible with modern missing data techniques has increased dramatically, and software options are light years ahead of where they were. This article provides an update on the state of the art that catalogs important innovations from the past two decades of missing data research. The paper addresses topics described in the original paper, including developments related to missing data theory, full information maximum likelihood, Bayesian estimation, multiple imputation, and models for missing not at random processes. The paper also describes newer factored regression specifications and missing data handling for multilevel models, both of which have been a focus of recent research. The paper concludes with a summary of the current software landscape and a discussion of several practical issues. .},
   publisher = {American Psychological Association (APA)},
 }
 
@@ -901,6 +943,20 @@
   publisher = {Cambridge University Press (CUP)},
 }
 
+@Article{Haqiqatkhah-Ryan-Hamaker-2024,
+  author = {MohammadHossein M. Haqiqatkhah and Ois{\'i}n Ryan and Ellen L. Hamaker},
+  date = {2024-03},
+  journaltitle = {Multivariate Behavioral Research},
+  title = {Skewness and staging: Does the floor effect induce bias in multilevel {AR}(1) models?},
+  doi = {10.1080/00273171.2023.2254769},
+  issn = {1532-7906},
+  number = {2},
+  pages = {289--319},
+  volume = {59},
+  abstract = {Multilevel autoregressive models are popular choices for the analysis of intensive longitudinal data in psychology. Empirical studies have found a positive correlation between autoregressive parameters of affective time series and the between-person measures of psychopathology, a phenomenon known as the staging effect. However, it has been argued that such findings may represent a statistical artifact: Although common models assume normal error distributions, empirical data (for instance, measurements of negative affect among healthy individuals) often exhibit the floor effect, that is response distributions with high skewness, low mean, and low variability. In this paper, we investigated whether-and to what extent-the floor effect leads to erroneous conclusions by means of a simulation study. We describe three dynamic models which have meaningful substantive interpretations and can produce floor-effect data. We simulate multilevel data from these models, varying skewness independent of individuals' autoregressive parameters, while also varying the number of time points and cases. Analyzing these data with the standard multilevel AR(1) model we found that positive bias only occurs when modeling with random residual variance, whereas modeling with fixed residual variance leads to negative bias. We discuss the implications of our study for data collection and modeling choices.},
+  publisher = {Informa UK Limited},
+}
+
 @Article{Haslbeck-Ryan-2022,
   author = {Jonas M. B. Haslbeck and Oisin Ryan},
   date = {2022-09},
@@ -1039,6 +1095,20 @@
   publisher = {SAGE Publications},
 }
 
+@Article{Humberg-Grund-Nestler-2024,
+  author = {Sarah Humberg and Simon Grund and Steffen Nestler},
+  date = {2024-07},
+  journaltitle = {Behavior Research Methods},
+  title = {Estimating nonlinear effects of random slopes: A comparison of multilevel structural equation modeling with a two-step, a single-indicator, and a plausible values approach},
+  doi = {10.3758/s13428-024-02462-9},
+  issn = {1554-3528},
+  number = {7},
+  pages = {7912--7938},
+  volume = {56},
+  abstract = {Multilevel structural equation modeling (MSEM) is a statistical framework of major relevance for research concerned with people's intrapersonal dynamics. An application domain that is rapidly gaining relevance is the study of individual differences in the within-person association (WPA) of variables that fluctuate over time. For instance, an individual's social reactivity -- their emotional response to social situations -- can be represented as the association between repeated measurements of the individual's social interaction quantity and momentary well-being. MSEM allows researchers to investigate the associations between WPAs and person-level outcome variables (e.g., life satisfaction) by specifying the WPAs as random slopes in the structural equation on level 1 and using the latent representations of the slopes to predict outcomes on level 2. Here, we are concerned with the case in which a researcher is interested in nonlinear effects of WPAs on person-level outcomes -- a U-shaped effect of a WPA, a moderation effect of two WPAs, or an effect of congruence between two WPAs -- such that the corresponding MSEM includes latent interactions between random slopes. We evaluate the nonlinear MSEM approach for the three classes of nonlinear effects (U-shaped, moderation, congruence) and compare it with three simpler approaches: a simple two-step approach, a single-indicator approach, and a plausible values approach. We use a simulation study to compare the approaches on accuracy of parameter estimates and inference. We derive recommendations for practice and provide code templates and an illustrative example to help researchers implement the approaches.},
+  publisher = {Springer Science and Business Media LLC},
+}
+
 @Article{Hunter-2024,
   author = {Michael D. Hunter},
   date = {2024-11},
@@ -1151,6 +1221,20 @@
   publisher = {Springer Science and Business Media LLC},
 }
 
+@Article{Koslowski-Holtmann-2025,
+  author = {Kenneth Koslowski and Jana Holtmann},
+  date = {2025-11},
+  journaltitle = {Multivariate Behavioral Research},
+  title = {Unique contributions of dynamic affect indicators -- beyond static variability},
+  doi = {10.1080/00273171.2025.2545367},
+  issn = {1532-7906},
+  number = {6},
+  pages = {1199--1220},
+  volume = {60},
+  abstract = {Indicators of affect dynamics (IADs) capture temporal dependencies and instability in affective trajectories over time. However, the relevance of IADs for the prediction of time-invariant outcomes (e.g., depressive symptoms) was recently challenged due to results suggesting low predictive utility beyond intraindividual means and variances. We argue that these results may in part be explained by mathematical redundancies between IADs and static variability as well as the chosen modeling strategy. In three extensive simulation studies we investigate the accuracy and power for detecting non-null relations between IADs and an outcome variable in different relevant settings, illustrating the effect of the length of a time series, the presence of missing values or measurement error, as well as of erroneously fixing innovation variances to be equal across persons. We show that, if uncertainty in individual IAD estimates is not accounted for, relations between IADs (i.e., autoregressive effects) and a time-invariant outcome are underestimated even in large samples and propose the use of a latent multilevel one-step approach. In an empirical application we illustrate that the different modeling approaches can lead to different substantive conclusions regarding the role of negative affect inertia in the prediction of depressive symptoms.},
+  publisher = {Informa UK Limited},
+}
+
 @Article{Kraiss-Vaessen-Klooster-2024,
   author = {Jannis T. Kraiss and Thomas Vaessen and Peter M. {ten Klooster}},
   date = {2024-05},
@@ -1231,6 +1315,17 @@
   publisher = {American Psychological Association (APA)},
 }
 
+@Article{Lai-Liu-2026,
+  author = {Mark H. C. Lai and Siwei Liu},
+  date = {2026-04},
+  journaltitle = {Psychological Methods},
+  title = {A two-stage approach to account for measurement error when using empirical {Bayes} estimates of random slopes},
+  doi = {10.1037/met0000838},
+  issn = {1082-989X},
+  abstract = {Psychological researchers have increasingly used individual- or cluster-specific slopes, also called random slopes in multilevel models, to operationalize dynamic constructs, such as individual growth, emotion inertia, and stress reactivity. However, the empirical Bayes estimates of random slopes, commonly used as predictors of cluster-level outcomes, are generally not reliable and could lead to biased results. Whereas multilevel structural equation modeling (MSEM) accounts for such measurement error, we propose a flexible two-stage approach that uses separate multilevel modeling and single-level structural equation modeling, which is computationally more efficient and gives similar estimates to MSEM. The proposed approach is demonstrated through an empirical example of stress reactivity. Results from three simulation studies show that the two-stage approach gives accurate estimates and inferences across a wide range of conditions, has substantially shorter computational time than MSEM for large cluster sizes, and has improved convergence when using penalized estimation in the first stage. .},
+  publisher = {American Psychological Association (APA)},
+}
+
 @Article{Le-Sun-Yap-etal-2026,
   author = {Flora Le and Tingyue Sun and Yang Yap and Lily A. Brown and Joshua F. Wiley},
   date = {2026-03},
@@ -1294,6 +1389,29 @@
   issn = {1935-1054},
   abstract = {In applied research, the decision to utilize multilevel modeling (MLM) is commonly guided by comparing a point estimate of the unconditional intraclass correlation coefficient (ICC) against some recommended threshold (e.g., 0.05). This na{\"i}ve approach, however, fails to account for sampling uncertainty and provides no formal inferential justification for a decision. The current work introduces negligible effect significance testing (or equivalence testing) for the ICC, proposing a framework that performs this test using a pivotal quantity of the ICC based on the F statistic. Furthermore, we offer guidance to help researchers define ``negligible'' that utilizes the design effect to characterize a tolerable level of variance inflation. R code illustrating the proposed procedure is provided.},
   publisher = {American Educational Research Association (AERA)},
+}
+
+@Article{Leger-Turiano-Bowling-etal-2021,
+  author = {Kate A. Leger and Nicholas A. Turiano and William Bowling and Jessica L. Burris and David M. Almeida},
+  date = {2021-05},
+  journaltitle = {Psychological Science},
+  title = {Personality traits predict long-term physical health via affect reactivity to daily stressors},
+  doi = {10.1177/0956797620980738},
+  issn = {1467-9280},
+  number = {5},
+  pages = {755--765},
+  volume = {32},
+  abstract = {Researchers hypothesize that how people react to daily stressful events partly explains the relationship between personality and health, yet no study has examined longitudinal associations between these factors. The current study focused on the role of negative affect reactivity to daily stressful events as a mediating pathway between personality and physical health outcomes using three waves of data spanning 20 years from a nationwide probability sample of 1,176 adults. Results indicated that negative affect reactivity partially mediated personality and physical health. Wave 1 neuroticism was associated with greater negative affect reactivity at Wave 2, which predicted the development of chronic conditions and functional limitations at Wave 3. Higher conscientiousness at Wave 1 was associated with less negative affect reactivity at Wave 2, which predicted better physical health at Wave 3. These findings highlight the usefulness of using a daily-stress framework for understanding how personality impacts health over time, which has important implications for stress management and disease prevention.},
+  publisher = {SAGE Publications},
+}
+
+@Article{Letzelter-Courrier-Katsahian-etal-2026,
+  author = {Philom{\`e}ne Letzelter and Violaine Courrier and Sandrine Katsahian and Agathe Guilloux},
+  date = {2026},
+  journaltitle = {Proceedings of Machine Learning Research},
+  title = {Latent class mixed model variational autoencoders for scalable phenotyping of health trajectories},
+  volume = {346},
+  abstract = {Clustering longitudinal health trajectories requires handling high-dimensional measurements, irregular visit times, and subject-level heterogeneity while retaining clinically interpretable structure. Existing methods address this only partially: latent-class mixed models yield an interpretable, covariate-driven partition but do not scale past a handful of markers, while deep time-series clustering scales at the cost of that structure and generally requires a common time grid. We introduce the Latent Class Mixed Model Variational Autoencoder (LCMM-VAE), a deep generative model whose latent prior is a mixture of class-specific linear mixed models, so that each subject's latent trajectory decomposes into its class mean trajectory and a subject-specific deviation. We derive a variational EM algorithm whose class responsibilities, random effects and mixed-model parameters are updated in closed form, and provide identifiability guarantees under stated conditions. Experiments on simulated and real longitudinal cohorts show that LCMM-VAE returns a partition, a reconstruction of incomplete trajectories and interpretable class-level dynamics at once, while remaining competitive with classical and deep baselines. on PhysioNet and the UCI Machine Learning Repository. Our code is available at https://github.com/philomeneletzelter/lcmm-vae.},
 }
 
 @Article{Levi-Shoham-Amir-etal-2021,
@@ -1488,6 +1606,20 @@
   publisher = {National Academy of Sciences},
 }
 
+@Article{Makrooni-OShea-Geeleher-etal-2022,
+  author = {Mohammad A. Makrooni and D{\'o}nal O'Shea and Paul Geeleher and Cathal Seoighe},
+  date = {2022-10},
+  journaltitle = {PLOS Computational Biology},
+  title = {Random-effects meta-analysis of effect sizes as a unified framework for gene set analysis},
+  doi = {10.1371/journal.pcbi.1010278},
+  issn = {1553-7358},
+  number = {10},
+  pages = {e1010278},
+  volume = {18},
+  abstract = {Gene set analysis (GSA) remains a common step in genome-scale studies because it can reveal insights that are not apparent from results obtained for individual genes. Many different computational tools are applied for GSA, which may be sensitive to different types of signals; however, most methods implicitly test whether there are differences in the distribution of the effect of some experimental condition between genes in gene sets of interest. We have developed a unifying framework for GSA that first fits effect size distributions, and then tests for differences in these distributions between gene sets. These differences can be in the proportions of genes that are perturbed or in the sign or size of the effects. Inspired by statistical meta-analysis, we take into account the uncertainty in effect size estimates by reducing the influence of genes with greater uncertainty on the estimation of distribution parameters. We demonstrate, using simulation and by application to real data, that this approach provides significant gains in performance over existing methods. Furthermore, the statistical tests carried out are defined in terms of effect sizes, rather than the results of prior statistical tests measuring these changes, which leads to improved interpretability and greater robustness to variation in sample sizes.},
+  publisher = {Public Library of Science (PLoS)},
+}
+
 @Article{Manthey-Hassan-Carr-etal-2021,
   author = {Jakob Manthey and Syed Ahmed Hassan and Sinclair Carr and Carolin Kilian and S{\"o}ren Kuitunen-Paul and J{\"u}rgen Rehm},
   date = {2021-05},
@@ -1585,6 +1717,20 @@
   volume = {36},
   abstract = {The occurrence of daily hassles is associated with increased subsequent levels of negative affect. Neuroticism has been found to exacerbate this effect. So far, most research used single-item measures for the assessment of daily hassles or relied on daily diary studies. This study aimed to examine the interrelations of daily hassles, negative affect reactivity, and neuroticism in daily life employing an extensive inventory of daily hassles. Seventy participants (18-30 years; $M = 23.9$ years, $59\%$ female) completed a 4-week smartphone-based ecological momentary assessment study reporting the occurrence and perceived strain of daily hassles as well as negative affect at five semi-random signals between 9 a.m. and 8 p.m. Multilevel analyses revealed significant associations between elevated levels of negative affect and higher cumulative daily hassle strain ratings per signal in concurrent and time-lagged analyses. Contrary to our expectations, there was no moderation by neuroticism on these associations. The results suggest that daily hassles can accumulate in their impact on mood in daily life and exert a prolonged effect on negative affect. The absence of a significant moderation by neuroticism may be interpreted in the light of methodological specifics of this study.},
   publisher = {Wiley},
+}
+
+@Article{Miller-Ferrer-Ghisletta-2025,
+  author = {Matt L. Miller and Emilio Ferrer and Paolo Ghisletta},
+  date = {2025-07},
+  journaltitle = {International Journal of Behavioral Development},
+  title = {The current practice of latent growth curve modeling in the social and behavioral sciences: Observations and recommendations},
+  doi = {10.1177/01650254241269723},
+  issn = {1464-0651},
+  number = {4},
+  pages = {389--397},
+  volume = {49},
+  abstract = {We examine recommendations for three key features of latent growth curve models in the structural equation modeling framework. As a basis for the discussion, we review current practice in the social and behavioral sciences literature as found in 441 reports published in the 19 months beginning in January 2019 and compare our findings to extant recommendations. We then provide suggestions for empirical researchers, reviewing the application of these very popular models, specifically focusing on comparison of alternative change models, time metric and interval features implemented, and the treatment of individually varying time intervals.},
+  publisher = {SAGE Publications},
 }
 
 @Article{Moeyaert-Manolov-Rodabaugh-2020,
@@ -2145,6 +2291,20 @@
   publisher = {Elsevier BV},
 }
 
+@Article{Rizzo-Cashin-Bagg-etal-2022,
+  author = {Rodrigo R. N. Rizzo and Aidan G. Cashin and Matthew K. Bagg and Sylvia M. Gustin and Hopin Lee and James H. McAuley},
+  date = {2022-08},
+  journaltitle = {Prevention Science},
+  title = {A systematic review of the reporting quality of observational studies that use mediation analyses},
+  doi = {10.1007/s11121-022-01349-5},
+  issn = {1573-6695},
+  number = {6},
+  pages = {1041--1052},
+  volume = {23},
+  abstract = {Mediation analysis is a common statistical method used to investigate mechanisms of health exposure and interventions. The reporting quality of mediation studies used in randomised controlled trials has been considered heterogeneous and incomplete. The reporting quality of mediation analysis in observational studies is unknown. We conducted a systematic review to describe the reporting standards of recently published observational studies that used mediation analysis to understand the mechanism of health exposures. We searched for studies published between June 2017 and June 2019 indexed in EMBASE, MEDLINE and PsycINFO. Two reviewers screened articles and selected a random sample of 50 eligible studies for inclusion. We included studies across 13 healthcare fields and ten different health conditions. Most studies (74\%) collected data on healthy individuals to assess their risk of developing a health disorder. Psychosocial and behavioural factors (self-control, self-esteem, alcohol consumption, pain) were the most prevalent exposures ( n = 30, 60\%), outcomes ( n = 23, 46\%) and mediators ( n = 29, 58\%). Most studies used a cross-sectional design (64\%, n = 32), and a few studies reported sample size calculations (4\%, n = 8). In 20\% ( n = 10) of the studies, adjustment for confounders was reported. Only 10\% ( n = 5) of studies reported the assumptions underlying the mediation analysis, and 14\% ( n = 7) of studies conducted some sensitivity analysis to assess the degree which unmeasured confounders would affect the estimate of the mediation effect. Mediation analysis is a common method used to investigate mechanisms in prevention research. The reporting of mediation analysis in observational studies is incomplete and may impact reproducibility, evidence synthesis and implementation.},
+  publisher = {Springer Science and Business Media LLC},
+}
+
 @Unpublished{Robette-2021,
   author = {Nicolas Robette},
   date = {2021-02},
@@ -2153,6 +2313,19 @@
   howpublished = {SocArXiv},
   abstract = {Parametric regression models became the dominant tool of quantitative sociology. This dominance is not without its challenges and many criticisms have been expressed, both statistically and epistemologically. Still, the development of data mining, and then of machine learning, has led to the emergence of methodological approaches that make it possible to overcome most of the limitations of parametric regression models, for the various types of use that are of interest to the social sciences. We argue that recursive partitioning in particular may be highly vauable for social sciences. Indeed, this approach has a number of technical advantages over parametric regression and, above all, it is consistent with a conception of social determinations in terms of configurations of interdependent factors (and not of additions of independent factors). In a second step, we review a range of tools for interpreting the results obtained from recursive partitioning algorithms. Together, they form a very complete toolbox for the social sciences and show that recursive partitioning is no longer a black box as soon as the appropriate interpretative tools are mobilized. Finally, we illustrate the methods presented using sociological examples from the world of cinema. In doing so, we will show that these methods make it possible to deal with the different types of problems that arise in the social sciences when parametric regressions are usually used, in this case the study of structure effects and the ranking of explanatory factors.},
   annotation = {machine-learning, machine-learning-trees},
+}
+
+@Article{Rohrer-Hunermund-Arslan-etal-2022,
+  author = {Julia M. Rohrer and Paul H{\"u}nermund and Ruben C. Arslan and Malte Elson},
+  date = {2022-04},
+  journaltitle = {Advances in Methods and Practices in Psychological Science},
+  title = {That's a lot to process! Pitfalls of popular path models},
+  doi = {10.1177/25152459221095827},
+  issn = {2515-2459},
+  number = {2},
+  volume = {5},
+  abstract = {Path models to test claims about mediation and moderation are a staple of psychology. But applied researchers may sometimes not understand the underlying causal inference problems and thus endorse conclusions that rest on unrealistic assumptions. In this article, we aim to provide a clear explanation for the limited conditions under which standard procedures for mediation and moderation analysis can succeed. We discuss why reversing arrows or comparing model fit indices cannot tell us which model is the right one and how tests of conditional independence can at least tell us where our model goes wrong. Causal modeling practices in psychology are far from optimal but may be kept alive by domain norms that demand every article makes some novel claim about processes and boundary conditions. We end with a vision for a different research culture in which causal inference is pursued in a much slower, more deliberate, and collaborative manner.},
+  publisher = {SAGE Publications},
 }
 
 @Article{Rousselet-Pernet-Wilcox-2021,
@@ -2579,6 +2752,20 @@
   publisher = {Institute of Mathematical Statistics},
 }
 
+@Article{Veldkamp-Grasman-Molenaar-2025,
+  author = {Karel Veldkamp and Raoul Grasman and Dylan Molenaar},
+  date = {2025-02},
+  journaltitle = {British Journal of Mathematical and Statistical Psychology},
+  title = {Handling missing data in variational autoencoder based item response theory},
+  doi = {10.1111/bmsp.12363},
+  issn = {2044-8317},
+  number = {1},
+  pages = {378--397},
+  volume = {78},
+  abstract = {Recently Variational Autoencoders (VAEs) have been proposed as a method to estimate high dimensional Item Response Theory (IRT) models on large datasets. Although these improve the efficiency of estimation drastically compared to traditional methods, they have no natural way to deal with missing values. In this paper, we adapt three existing methods from the VAE literature to the IRT setting and propose one new method. We compare the performance of the different VAE-based methods to each other and to marginal maximum likelihood estimation for increasing levels of missing data in a simulation study for both three- and ten-dimensional IRT models. Additionally, we demonstrate the use of the VAE-based models on an existing algebra test dataset. Results confirm that VAE-based methods are a time-efficient alternative to marginal maximum likelihood, but that a larger number of importance-weighted samples are needed when the proportion of missing values is large.},
+  publisher = {Wiley},
+}
+
 @Article{Wang-Fang-Bergeman-2026,
   author = {Lijuan Wang and Yuan Fang and Cindy S. Bergeman},
   date = {2026-01},
@@ -2636,6 +2823,20 @@
   annotation = {ild, ild-mediation},
 }
 
+@Article{Wenzel-Brose-2023,
+  author = {Mario Wenzel and Annette Brose},
+  date = {2023-03},
+  journaltitle = {Emotion},
+  title = {Addressing measurement issues in affect dynamic research: Modeling emotional inertia's reliability to improve its predictive validity of depressive symptoms},
+  doi = {10.1037/emo0001108},
+  issn = {1528-3542},
+  number = {2},
+  pages = {412--424},
+  volume = {23},
+  abstract = {Methodical developments facilitated research on the time-dynamic nature of emotions, introducing novel emotion dynamic measures such as emotional inertia that initially showed significant associations with well-being outcomes like depressive symptoms. However, recent research has challenged this notion by demonstrating that negative emotion inertia's explanatory power in predicting depressive symptoms vanished once mean negative emotion was controlled for. Emotional inertia is often modeled by a two-step approach that first derives estimates of emotional inertia and then uses those to predict depressive symptoms. In the present research, we reanalyzed five experience sampling data sets (N = 875 participants) and demonstrate that this two-step approach leads to low reliability of negative emotion inertia, $\bar{r}_{sb}$ = .52; thereby, attenuating its association with depressive symptoms, as reflected by only 1.3\% added explained variance in depressive symptoms above mean negative emotion. As an alternative, we propose a novel one-step approach that adjusts for unreliability of inertia estimates: We introduce a latent inertia factor that is defined by the autocorrelation of various emotion items. Using dynamic structural equation models, this latent factor is simultaneously used to predict depressive symptoms. Here, negative emotion inertia showed good reliability, $\bar{\omega}$ = .81, and explained an additional 4.5\% of the total variance in depressive symptoms. Thus, our results demonstrate that emotion dynamic measures can be an important feature of individual well-being if their lower reliability compared with mean negative emotion is modeled and corrected for in dynamic structural equation models. .},
+  publisher = {American Psychological Association (APA)},
+}
+
 @Article{Wenzel-Rowland-Kubiak-2021,
   author = {Mario Wenzel and Zarah Rowland and Thomas Kubiak},
   date = {2021-04},
@@ -2647,6 +2848,20 @@
   pages = {232--242},
   volume = {37},
   abstract = {While prior research has found mindfulness to be linked with emotional responses to events, less is known about this effect in a non-clinical sample. Even less is known regarding the mechanisms of the underlying processes: It is unclear whether participants who exhibit increased acceptance show decreased emotional reactivity (i.e., lower affective responses towards events overall) or a speedier emotional recovery (i.e., subsequent decrease in negative affect) due to adopting an accepting stance. To address these questions, we re-analysed two Ambulatory Assessment data sets. The first ( N Study1 = 125) was a 6-week randomized controlled trial (including a 40-day ambulatory assessment); the second ( N Study2 = 175) was a 1-week ambulatory assessment study. We found state mindfulness to be more strongly associated with emotional reactivity than with recovery, and that only emotional reactivity was significantly dampened by mindfulness training. Regarding the different facets of mindfulness, we found that the strongest predictor of both emotional reactivity and recovery was non-judgemental acceptance. Finally, we found that being aware of one's own thoughts and behaviour could be beneficial or detrimental for emotional recovery, depending on whether participants accepted their thoughts and emotions. Together, these findings provide evidence for predictions derived from the monitoring and acceptance theory.},
+  publisher = {Wiley},
+}
+
+@Article{Wray-Monti-Kahler-etal-2020,
+  author = {Tyler B. Wray and Peter M. Monti and Christopher W. Kahler and John P. Guigayoma},
+  date = {2020-12},
+  journaltitle = {Addiction},
+  title = {Using ecological momentary assessment ({EMA}) to explore mechanisms of alcohol-involved {HIV} risk behavior among men who have sex with men ({MSM})},
+  doi = {10.1111/add.15053},
+  issn = {1360-0443},
+  number = {12},
+  pages = {2293--2302},
+  volume = {115},
+  abstract = {Background and Aims Heavy drinking is associated with increased risk of incident HIV infection among men who have sex with men (MSM). Past studies suggest that this association may be due to the tendency for intoxication to interfere with condom use. However, research on potential causal mechanisms explaining this relationship has been limited primarily to laboratory studies. In this study, we tested several potential mediators of the relationship between alcohol use level and HIV risk behavior. Design Ecological momentary assessment (EMA) methods conducted over a 30-day period. Setting and participants/cases MSM ( n  = 100) in the northeastern United States. Measurements Participants completed daily diary surveys and up to six experience sampling surveys randomly prompted throughout the day. Findings Very heavy levels of drinking (12+ drinks) increased the odds of engaging in any sex [odds ratio (OR) = 1.87, P  \&lt; 0.001]. Coefficient products and 95\% confidence intervals indicated that both subjective sexual arousal (OR = 1.52, P  \&lt; 0.001) and sex intentions (OR = 1.74, P  \&lt; 0.001) significantly mediated the association between very heavy drinking and the odds of sex. When participants reported sex, the odds of engaging in high-risk condomless anal sex (CAS) increased incrementally after drinking heavily (five to 11 drinks; OR = 3.27, P  = 0.006) and very heavily (12+ drinks; OR = 4.42, P  \&lt; 0.001). Only subjective sexual arousal significantly mediated the association between alcohol use level and high-risk CAS (OR = 1.16, P  = 0.040). Conclusions Increases in subjective sexual arousal after drinking heavily appear to partly account for alcohol-related HIV risk behaviors in the daily lives of men who have sex with men. Alcohol's role in strengthening motivationally consistent emotional states may therefore play a more important role in facilitating alcohol-involved HIV risk than explicit sexual motivation.},
   publisher = {Wiley},
 }
 
@@ -2689,6 +2904,20 @@
   volume = {55},
   abstract = {Outliers can be more problematic in longitudinal data than in independent observations due to the correlated nature of such data. It is common practice to discard outliers as they are typically regarded as a nuisance or an aberration in the data. However, outliers can also convey meaningful information concerning potential model misspecification, and ways to modify and improve the model. Moreover, outliers that occur among the latent variables (innovative outliers) have distinct characteristics compared to those impacting the observed variables (additive outliers), and are best evaluated with different test statistics and detection procedures. We demonstrate and evaluate the performance of an outlier detection approach for multi-subject state-space models in a Monte Carlo simulation study, with corresponding adaptations to improve power and reduce false detection rates. Furthermore, we demonstrate the empirical utility of the proposed approach using data from an ecological momentary assessment study of emotion regulation together with an open-source software implementation of the procedures.},
   publisher = {Informa UK Limited},
+}
+
+@Article{Yuan-Zhang-2024,
+  author = {Ke-Hai Yuan and Zhiyong Zhang},
+  date = {2024-08},
+  journaltitle = {Journal of Behavioral Data Science},
+  title = {Modeling data with measurement errors but without predefined metrics: Fact versus fallacy},
+  doi = {10.35566/jbds/yuan},
+  issn = {2575-8306},
+  number = {2},
+  pages = {1--28},
+  volume = {4},
+  abstract = {Data in social and behavioral sciences typically contain measurement errors and also do not have predefined metrics. Structural equation modeling (SEM) is commonly used to analyze such data. This article discuss issues in latent-variable modeling as compared to regression analysis with composite-scores. Via logical reasoning and analytical results as well as the analyses of two real datasets, several misconceptions related to bias and accuracy of parameter estimates, standardization of variables, and result interpretation are clarified. The results are expected to facilitate better understanding of the strength and limitations of SEM and regression analysis with weighted composites, and to advance social and behavioral data science.},
+  publisher = {International Society for Data Science and Analytics},
 }
 
 @Article{Zeileis-Koll-Graham-2020,

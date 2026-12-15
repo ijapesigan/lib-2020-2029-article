@@ -1,7 +1,7 @@
 lib-2020-2029-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-13 04:38:45
+2026-12-15 20:07:24
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -108,6 +108,15 @@ Bakk, Z., & Kuha, J. (2021). Relating latent class membership to
 external variables: An overview. *British Journal of Mathematical and
 Statistical Psychology*, *74*(2), 340–362.
 <https://doi.org/10.1111/bmsp.12227>
+
+</div>
+
+<div id="ref-Bansal-Deshpande-Sarawagi-2021" class="csl-entry">
+
+Bansal, P., Deshpande, P., & Sarawagi, S. (2021). Missing value
+imputation on multidimensional time series. *Proceedings of the VLDB
+Endowment*, *14*(11), 2533–2545.
+<https://doi.org/10.14778/3476249.3476300>
 
 </div>
 
@@ -247,6 +256,15 @@ Chen, M., Chow, S.-M., Hammal, Z., Messinger, D. S., & Cohn, J. F.
 capture interactive infant-mother head movement dynamics. *Multivariate
 Behavioral Research*, *56*(5), 739–767.
 <https://doi.org/10.1080/00273171.2020.1762065>
+
+</div>
+
+<div id="ref-Chen-Hunter-Chow-2026" class="csl-entry">
+
+Chen, M., Hunter, M. D., & Chow, S.-M. (2026). Detecting critical change
+in dynamics through outlier detection with time-varying parameters.
+*British Journal of Mathematical and Statistical Psychology*, *79*(2),
+237–262. <https://doi.org/10.1111/bmsp.70010>
 
 </div>
 
@@ -432,6 +450,14 @@ Bringmann, L. F.</span> (2025). Modeling categorical time-to-event data:
 The example of social interaction dynamics captured with
 event-contingent experience sampling methods. *Psychological Methods*,
 *30*(6), 1345–1363. <https://doi.org/10.1037/met0000598>
+
+</div>
+
+<div id="ref-Enders-2025" class="csl-entry">
+
+Enders, C. K. (2025). Missing data: An update on the state of the art.
+*Psychological Methods*, *30*(2), 322–339.
+<https://doi.org/10.1037/met0000563>
 
 </div>
 
@@ -629,6 +655,15 @@ psychopathology. *Development and Psychopathology*, *36*(5), 2285–2293.
 
 </div>
 
+<div id="ref-Haqiqatkhah-Ryan-Hamaker-2024" class="csl-entry">
+
+Haqiqatkhah, M. M., Ryan, O., & Hamaker, E. L. (2024). Skewness and
+staging: Does the floor effect induce bias in multilevel AR(1) models?
+*Multivariate Behavioral Research*, *59*(2), 289–319.
+<https://doi.org/10.1080/00273171.2023.2254769>
+
+</div>
+
 <div id="ref-Haslbeck-Ryan-2022" class="csl-entry">
 
 Haslbeck, J. M. B., & Ryan, O. (2022). Recovering within-person dynamics
@@ -721,6 +756,16 @@ Journal of Personality*, *34*(6), 1037–1059.
 
 </div>
 
+<div id="ref-Humberg-Grund-Nestler-2024" class="csl-entry">
+
+Humberg, S., Grund, S., & Nestler, S. (2024). Estimating nonlinear
+effects of random slopes: A comparison of multilevel structural equation
+modeling with a two-step, a single-indicator, and a plausible values
+approach. *Behavior Research Methods*, *56*(7), 7912–7938.
+<https://doi.org/10.3758/s13428-024-02462-9>
+
+</div>
+
 <div id="ref-Hunter-2024" class="csl-entry">
 
 Hunter, M. D. (2024). State space mixture modeling: Finding people with
@@ -794,6 +839,15 @@ dynamics: A randomized controlled trial. *Mindfulness*, *12*(6),
 
 </div>
 
+<div id="ref-Koslowski-Holtmann-2025" class="csl-entry">
+
+Koslowski, K., & Holtmann, J. (2025). Unique contributions of dynamic
+affect indicators – beyond static variability. *Multivariate Behavioral
+Research*, *60*(6), 1199–1220.
+<https://doi.org/10.1080/00273171.2025.2545367>
+
+</div>
+
 <div id="ref-Kraiss-Vaessen-Klooster-2024" class="csl-entry">
 
 <span class="nocase">Kraiss, J. T., Vaessen, T., & ten Klooster, P.
@@ -852,6 +906,14 @@ measurement error. *Psychological Methods*, *27*(4), 568–588.
 
 </div>
 
+<div id="ref-Lai-Liu-2026" class="csl-entry">
+
+Lai, M. H. C., & Liu, S. (2026). A two-stage approach to account for
+measurement error when using empirical Bayes estimates of random slopes.
+*Psychological Methods*. <https://doi.org/10.1037/met0000838>
+
+</div>
+
 <div id="ref-LeBourdonnec-Valeri-ProustLima-2025" class="csl-entry">
 
 Le Bourdonnec, K., Valeri, L., & Proust-Lima, C. (2025). Continuous-time
@@ -896,6 +958,24 @@ The mediating role of daily affect dynamics in bidirectional and
 longitudinal associations between depressive symptoms and inflammation.
 *Biopsychosocial Science and Medicine*, *88*(6), 521–534.
 <https://doi.org/10.1097/psy.0000000000001494>
+
+</div>
+
+<div id="ref-Leger-Turiano-Bowling-etal-2021" class="csl-entry">
+
+Leger, K. A., Turiano, N. A., Bowling, W., Burris, J. L., & Almeida, D.
+M. (2021). Personality traits predict long-term physical health via
+affect reactivity to daily stressors. *Psychological Science*, *32*(5),
+755–765. <https://doi.org/10.1177/0956797620980738>
+
+</div>
+
+<div id="ref-Letzelter-Courrier-Katsahian-etal-2026" class="csl-entry">
+
+Letzelter, P., Courrier, V., Katsahian, S., & Guilloux, A. (2026).
+Latent class mixed model variational autoencoders for scalable
+phenotyping of health trajectories. *Proceedings of Machine Learning
+Research*, *346*.
 
 </div>
 
@@ -1035,6 +1115,15 @@ Academy of Sciences*, *120*(23).
 
 </div>
 
+<div id="ref-Makrooni-OShea-Geeleher-etal-2022" class="csl-entry">
+
+Makrooni, M. A., O’Shea, D., Geeleher, P., & Seoighe, C. (2022).
+Random-effects meta-analysis of effect sizes as a unified framework for
+gene set analysis. *PLOS Computational Biology*, *18*(10), e1010278.
+<https://doi.org/10.1371/journal.pcbi.1010278>
+
+</div>
+
 <div id="ref-Manthey-Hassan-Carr-etal-2021" class="csl-entry">
 
 Manthey, J., Hassan, S. A., Carr, S., Kilian, C., Kuitunen-Paul, S., &
@@ -1095,6 +1184,16 @@ O., & Kubiak, T. (2020). Increases of negative affect following daily
 hassles are not moderated by neuroticism: An ecological momentary
 assessment study. *Stress and Health*, *36*(5), 615–628.
 <https://doi.org/10.1002/smi.2964>
+
+</div>
+
+<div id="ref-Miller-Ferrer-Ghisletta-2025" class="csl-entry">
+
+Miller, M. L., Ferrer, E., & Ghisletta, P. (2025). The current practice
+of latent growth curve modeling in the social and behavioral sciences:
+Observations and recommendations. *International Journal of Behavioral
+Development*, *49*(4), 389–397.
+<https://doi.org/10.1177/01650254241269723>
 
 </div>
 
@@ -1484,11 +1583,29 @@ Research in Personality*, *110*, 104487.
 
 </div>
 
+<div id="ref-Rizzo-Cashin-Bagg-etal-2022" class="csl-entry">
+
+Rizzo, R. R. N., Cashin, A. G., Bagg, M. K., Gustin, S. M., Lee, H., &
+McAuley, J. H. (2022). A systematic review of the reporting quality of
+observational studies that use mediation analyses. *Prevention Science*,
+*23*(6), 1041–1052. <https://doi.org/10.1007/s11121-022-01349-5>
+
+</div>
+
 <div id="ref-Robette-2021" class="csl-entry">
 
 Robette, N. (2021). *Trees and forests. Recursive partitioning as an
 alternative to parametric regression models in social sciences*.
 SocArXiv. <https://doi.org/10.31235/osf.io/z496a>
+
+</div>
+
+<div id="ref-Rohrer-Hunermund-Arslan-etal-2022" class="csl-entry">
+
+Rohrer, J. M., Hünermund, P., Arslan, R. C., & Elson, M. (2022). That’s
+a lot to process! Pitfalls of popular path models. *Advances in Methods
+and Practices in Psychological Science*, *5*(2).
+<https://doi.org/10.1177/25152459221095827>
 
 </div>
 
@@ -1780,6 +1897,15 @@ $\widehat{R}$ for assessing convergence of MCMC (with discussion).
 
 </div>
 
+<div id="ref-Veldkamp-Grasman-Molenaar-2025" class="csl-entry">
+
+Veldkamp, K., Grasman, R., & Molenaar, D. (2025). Handling missing data
+in variational autoencoder based item response theory. *British Journal
+of Mathematical and Statistical Psychology*, *78*(1), 378–397.
+<https://doi.org/10.1111/bmsp.12363>
+
+</div>
+
 <div id="ref-Wang-Fang-Bergeman-2026" class="csl-entry">
 
 Wang, L., Fang, Y., & Bergeman, C. S. (2026). Dynamic modeling with
@@ -1814,12 +1940,31 @@ two least-squares estimators for indirect effects. *Current Psychology*,
 
 </div>
 
+<div id="ref-Wenzel-Brose-2023" class="csl-entry">
+
+Wenzel, M., & Brose, A. (2023). Addressing measurement issues in affect
+dynamic research: Modeling emotional inertia’s reliability to improve
+its predictive validity of depressive symptoms. *Emotion*, *23*(2),
+412–424. <https://doi.org/10.1037/emo0001108>
+
+</div>
+
 <div id="ref-Wenzel-Rowland-Kubiak-2021" class="csl-entry">
 
 Wenzel, M., Rowland, Z., & Kubiak, T. (2021). Like clouds in a windy
 sky: Mindfulness training reduces negative affect reactivity in daily
 life in a randomized controlled trial. *Stress and Health*, *37*(2),
 232–242. <https://doi.org/10.1002/smi.2989>
+
+</div>
+
+<div id="ref-Wray-Monti-Kahler-etal-2020" class="csl-entry">
+
+Wray, T. B., Monti, P. M., Kahler, C. W., & Guigayoma, J. P. (2020).
+Using ecological momentary assessment (EMA) to explore mechanisms of
+alcohol-involved HIV risk behavior among men who have sex with men
+(MSM). *Addiction*, *115*(12), 2293–2302.
+<https://doi.org/10.1111/add.15053>
 
 </div>
 
@@ -1850,6 +1995,15 @@ You, D., Hunter, M. D., Chen, M., & Chow, S.-M. (2020). A diagnostic
 procedure for detecting outliers in linear state-space models.
 *Multivariate Behavioral Research*, *55*(2), 231–255.
 <https://doi.org/10.1080/00273171.2019.1627659>
+
+</div>
+
+<div id="ref-Yuan-Zhang-2024" class="csl-entry">
+
+Yuan, K.-H., & Zhang, Z. (2024). Modeling data with measurement errors
+but without predefined metrics: Fact versus fallacy. *Journal of
+Behavioral Data Science*, *4*(2), 1–28.
+<https://doi.org/10.35566/jbds/yuan>
 
 </div>
 
