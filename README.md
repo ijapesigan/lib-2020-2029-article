@@ -1,7 +1,7 @@
 lib-2020-2029-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-15 20:11:29
+2026-12-18 00:20:31
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -323,6 +323,14 @@ Multilevel latent differential structural equation model with short time
 series and time-varying covariates: A comparison of frequentist and
 Bayesian estimators. *Multivariate Behavioral Research*, *59*(5),
 934–956. <https://doi.org/10.1080/00273171.2024.2347959>
+
+</div>
+
+<div id="ref-Chow-2026" class="csl-entry">
+
+Chow, S.-M. (2026). It’s about time: Intensive longitudinal modeling
+with machine learning methods. *Multivariate Behavioral Research*.
+<https://doi.org/10.1080/00273171.2026.2755902>
 
 </div>
 
