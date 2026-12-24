@@ -1,7 +1,7 @@
 lib-2020-2029-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-18 00:23:59
+2026-12-24 02:00:28
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -56,6 +56,18 @@ autoregressive model. *European Journal of Psychological Assessment*,
 
 </div>
 
+<div id="ref-Almeida-Charles-Piazza-etal-2025" class="csl-entry">
+
+Almeida, D. M., Charles, S. T., Piazza, J. R., Stawski, R. S., Cichy, K.
+E., Cerino, E. S., Rush, J., Nicholson, J. S., Holmberg, J. C., Cramer,
+N., & Mogle, J. (2025). The <span class="nocase">National Study of Daily
+Experiences</span>: Protocol for assessments of daily stress,
+well-being, health, and salivary biomarkers in a longitudinal cohort.
+*JMIR Research Protocols*, *14*(2025), e76453.
+<https://doi.org/10.2196/76453>
+
+</div>
+
 <div id="ref-Alter-Counsell-2023" class="csl-entry">
 
 Alter, U., & Counsell, A. (2023). Determining negligible associations in
@@ -82,6 +94,15 @@ recommendations. *Organizational Research Methods*, *24*(2), 443–483.
 
 </div>
 
+<div id="ref-Arizmendi-Gates-Fredrickson-etal-2021" class="csl-entry">
+
+Arizmendi, C., Gates, K., Fredrickson, B., & Wright, A. (2021).
+Specifying exogeneity and bilinear effects in data-driven model
+searches. *Behavior Research Methods*, *53*(3), 1276–1288.
+<https://doi.org/10.3758/s13428-020-01469-2>
+
+</div>
+
 <div id="ref-Ash-Gueorguieva-Barnett-etal-2022" class="csl-entry">
 
 Ash, G. I., Gueorguieva, R., Barnett, N. P., Wang, W., Robledo, D. S.,
@@ -99,6 +120,14 @@ Experimental Research*, *46*(5), 783–796.
 Baek, E., Luo, W., & Lam, K. H. (2023). Meta-analysis of single-case
 experimental design using multilevel modeling. *Behavior Modification*,
 *47*(6), 1546–1573. <https://doi.org/10.1177/01454455221144034>
+
+</div>
+
+<div id="ref-Bailey-Hubner-Zitzmann-etal-2026" class="csl-entry">
+
+Bailey, D. H., Hübner, N., Zitzmann, S., Hecht, M., & Murayama, K.
+(2026). Illusory traits: Wrong but sometimes useful. *Psychological
+Review*, *133*(1), 173–186. <https://doi.org/10.1037/rev0000522>
 
 </div>
 
@@ -120,6 +149,17 @@ Endowment*, *14*(11), 2533–2545.
 
 </div>
 
+<div id="ref-BarczakScarboro-VanCappellen-Fredrickson-2021"
+class="csl-entry">
+
+Barczak-Scarboro, N. E., Van Cappellen, P., & Fredrickson, B. L. (2021).
+For whom do meditation interventions improve mental health symptoms?
+Looking at the roles of psychological and biological resources over
+time. *Mindfulness*, *12*(11), 2781–2793.
+<https://doi.org/10.1007/s12671-021-01742-1>
+
+</div>
+
 <div id="ref-BarKalifa-Bringmann-ZilchaMano-2024" class="csl-entry">
 
 Bar-Kalifa, E., Bringmann, L. F., & Zilcha-Mano, S. (2024). The role of
@@ -136,6 +176,13 @@ Beesley, L. J., & Taylor, J. M. G. (2021). A stacked approach for
 chained equations multiple imputation incorporating the substantive
 model. *Biometrics*, *77*(4), 1342–1354.
 <https://doi.org/10.1111/biom.13372>
+
+</div>
+
+<div id="ref-Bei-Navjeevan-2026" class="csl-entry">
+
+Bei, X., & Navjeevan, M. (2026). *Inference under first-order
+degeneracy*. <https://doi.org/10.48550/arXiv.2602.07377>
 
 </div>
 
@@ -240,6 +287,16 @@ ecological momentary assessment studies. *Psychological Assessment*,
 
 </div>
 
+<div id="ref-Charles-Mogle-Piazza-etal-2020" class="csl-entry">
+
+Charles, S. T., Mogle, J., Piazza, J. R., Karlamangla, A., & Almeida, D.
+M. (2020). Going the distance: The diurnal range of cortisol and its
+association with cognitive and physiological functioning.
+*Psychoneuroendocrinology*, *112*(2020), 104516.
+<https://doi.org/10.1016/j.psyneuen.2019.104516>
+
+</div>
+
 <div id="ref-Chen-Pustejovsky-2024" class="csl-entry">
 
 Chen, M., & Pustejovsky, J. E. (2024). Multilevel meta-analysis of
@@ -334,12 +391,38 @@ with machine learning methods. *Multivariate Behavioral Research*.
 
 </div>
 
+<div id="ref-Chow-Cho-Xiong-etal-2025" class="csl-entry">
+
+Chow, S.-M., Cho, Y. W., Xiong, X., Li, Y., Shen, Y., Das, J. N., Ji,
+L., & Kumara, S. (2025). Wavelet-based deep learning for multi-time
+scale affect forecasting. *Proceedings of the 89th Annual International
+Meeting of the Psychometric Society*.
+<https://doi.org/10.64028/xnlk150705>
+
+</div>
+
 <div id="ref-Courtney-Russell-2021" class="csl-entry">
 
 Courtney, J. B., & Russell, M. A. (2021). Testing affect regulation
 models of drinking prior to and after drinking initiation using
 ecological momentary assessment. *Psychology of Addictive Behaviors*,
 *35*(5), 597–608. <https://doi.org/10.1037/adb0000763>
+
+</div>
+
+<div id="ref-Cui-Fen-2021" class="csl-entry">
+
+Cui, Z., & Fen, C. (2021). *Using transformers to impute missing data*.
+Course project report, EECS 498, University of Michigan.
+<https://web.eecs.umich.edu/~wangluxy/courses/eecs498_wn2021/material_eecs498_wn21/report0.pdf>
+
+</div>
+
+<div id="ref-Dang-Ma-2026" class="csl-entry">
+
+Dang, J., & Ma, Z. (2026). *Fitting RI-CLPM is not enough: Diagnostic
+sensitivity and reporting practices in within-person longitudinal
+research*. <https://doi.org/10.48550/arXiv.2608.09951>
 
 </div>
 
@@ -406,6 +489,16 @@ concentration to predict natural environment alcohol consumption.
 
 </div>
 
+<div id="ref-Don-VanCappellen-Fredrickson-2021" class="csl-entry">
+
+Don, B. P., Van Cappellen, P., & Fredrickson, B. L. (2021).
+Understanding engagement in and affective experiences during physical
+activity: The role of meditation interventions. *Psychosomatic
+Medicine*, *83*(6), 592–601.
+<https://doi.org/10.1097/psy.0000000000000909>
+
+</div>
+
 <div id="ref-Don-VanCappellen-Fredrickson-2022" class="csl-entry">
 
 Don, B. P., Van Cappellen, P., & Fredrickson, B. L. (2022). Training in
@@ -424,6 +517,15 @@ Hart, T., Dvorak, R. D., Emery, N., Enkema, M., Fairbairn, C. E., …
 King, K. M. (2023). The daily association between affect and alcohol
 use: A meta-analysis of individual participant data. *Psychological
 Bulletin*, *149*(1-2), 1–24. <https://doi.org/10.1037/bul0000387>
+
+</div>
+
+<div id="ref-Dou-Ariens-Ceulemans-etal-2026" class="csl-entry">
+
+Dou, Z., Ariens, S., Ceulemans, E., & Lafit, G. (2026). Unravelling the
+small sample bias in AR(1) models: The pros and cons of available bias
+correction methods. *British Journal of Mathematical and Statistical
+Psychology*. <https://doi.org/10.1111/bmsp.70038>
 
 </div>
 
@@ -451,6 +553,13 @@ error. *Stats*, *4*(4), 1091–1115.
 
 </div>
 
+<div id="ref-Ekvall-Bottai-2026" class="csl-entry">
+
+Ekvall, K. O., & Bottai, M. (2026). Uniform inference in linear mixed
+models. *Biometrika*, *113*(1). <https://doi.org/10.1093/biomet/asaf079>
+
+</div>
+
 <div id="ref-Elmer-vanDuijn-Ram-etal-2025" class="csl-entry">
 
 <span class="nocase">Elmer, T., van Duijn, M. A. J., Ram, N., &
@@ -466,6 +575,15 @@ event-contingent experience sampling methods. *Psychological Methods*,
 Enders, C. K. (2025). Missing data: An update on the state of the art.
 *Psychological Methods*, *30*(2), 322–339.
 <https://doi.org/10.1037/met0000563>
+
+</div>
+
+<div id="ref-Falk-Chen-2026" class="csl-entry">
+
+Falk, C. F., & Chen, L. (2026). A comparison of scaled difference tests
+for forming confidence intervals in SEM. *Structural Equation Modeling:
+A Multidisciplinary Journal*, *33*(1), 19–31.
+<https://doi.org/10.1080/10705511.2025.2555612>
 
 </div>
 
@@ -523,6 +641,14 @@ positive health behaviours. *Psychology & Health*, *36*(4), 444–460.
 
 </div>
 
+<div id="ref-Freichel-Epskamp-2024" class="csl-entry">
+
+Freichel, R., & Epskamp, S. (2024). *Handling problematic between-person
+estimates in panel network models: A comparative simulation study*.
+PsyArXiv. <https://doi.org/10.31234/osf.io/eqaux>
+
+</div>
+
 <div id="ref-Fridberg-Wang-Porges-2022" class="csl-entry">
 
 Fridberg, D. J., Wang, Y., & Porges, E. (2022). Examining features of
@@ -547,6 +673,14 @@ sensitivity analysis for temporal bias in cross-sectional mediation.
 Gistelinck, F., & Loeys, T. (2020). Multilevel autoregressive models for
 longitudinal dyadic data. *TPM - Testing, Psychometrics, Methodology in
 Applied Psychology*, *27*, 433–452. <https://doi.org/10.4473/TPM27.3.7>
+
+</div>
+
+<div id="ref-Giurcanu-Presnell-2023" class="csl-entry">
+
+Giurcanu, M., & Presnell, B. (2023). Bootstrap inference for a class of
+non-regular estimators. *Bernoulli*, *29*(3), 2192–2218.
+<https://doi.org/10.3150/22-bej1538>
 
 </div>
 
@@ -718,6 +852,24 @@ Multidisciplinary Journal*, *28*(2), 229–236.
 
 </div>
 
+<div id="ref-Herriot-Wrosch-Hamm-etal-2020" class="csl-entry">
+
+Herriot, H., Wrosch, C., Hamm, J. M., & Pruessner, J. C. (2020).
+Stress-related trajectories of diurnal cortisol in older adulthood over
+12 years. *Psychoneuroendocrinology*, *121*(2020), 104826.
+<https://doi.org/10.1016/j.psyneuen.2020.104826>
+
+</div>
+
+<div id="ref-Higgins-LopezLopez-2026" class="csl-entry">
+
+Higgins, J. P. T., & López-López, J. A. (2026). Reflections on the
+I-squared index for measuring inconsistency in meta-analysis. *Research
+Synthesis Methods*, *17*(3), 389–402.
+<https://doi.org/10.1017/rsm.2025.10062>
+
+</div>
+
 <div id="ref-Hinshaw-Porter-Ahmad-2024" class="csl-entry">
 
 Hinshaw, S. P., Porter, P. A., & Ahmad, S. I. (2024). Developmental
@@ -810,11 +962,30 @@ in Statistics - Simulation and Computation*, *49*(1), 147–158.
 
 </div>
 
+<div id="ref-Jackson-Viechtbauer-vanAert-2024" class="csl-entry">
+
+<span class="nocase">Jackson, D., Viechtbauer, W., & van Aert, R. C.
+M.</span> (2024). Multistep estimators of the between-study covariance
+matrix under the multivariate random-effects model for meta-analysis.
+*Statistics in Medicine*, *43*(4), 756–773.
+<https://doi.org/10.1002/sim.9985>
+
+</div>
+
 <div id="ref-Jak-Cheung-2020" class="csl-entry">
 
 Jak, S., & Cheung, M. W.-L. (2020). Meta-analytic structural equation
 modeling with moderating effects on SEM parameters. *Psychological
 Methods*, *25*(4), 430–455. <https://doi.org/10.1037/met0000245>
+
+</div>
+
+<div id="ref-Jak-Cheung-2026" class="csl-entry">
+
+Jak, S., & Cheung, M. W.-L. (2026). Fitting two-level structural
+equation models to summary statistics: Leveling up meta-analytic
+structural equation modeling. *Psychological Methods*, *31*(6),
+1468–1484. <https://doi.org/10.1037/met0000864>
 
 </div>
 
@@ -835,6 +1006,17 @@ S., & Vandekar, S. (2023). Accurate confidence and Bayesian interval
 estimation for non-centrality parameters and effect size indices.
 *Psychometrika*, *88*(1), 253–273.
 <https://doi.org/10.1007/s11336-022-09899-x>
+
+</div>
+
+<div id="ref-Karlamangla-Almeida-Lachman-etal-2022" class="csl-entry">
+
+Karlamangla, A. S., Almeida, D. M., Lachman, M. E., Merkin, S. S.,
+Thomas, D., & Seeman, T. E. (2022). Diurnal dynamic range as index of
+dysregulation of system dynamics. A cortisol examplar using data from
+the <span class="nocase">Study of Midlife in the United States</span>.
+*Psychoneuroendocrinology*, *142*(2022), 105804.
+<https://doi.org/10.1016/j.psyneuen.2022.105804>
 
 </div>
 
@@ -1037,6 +1219,16 @@ multilevel vector autoregressive models in Stan, JAGS, and Mplus.
 
 </div>
 
+<div id="ref-Li-Xiong-Oravecz-etal-2026" class="csl-entry">
+
+Li, Y., Xiong, X., Oravecz, Z., & Chow, S.-M. (2026). Simultaneous
+detection of gradual and abrupt structural changes in Bayesian
+longitudinal modelling using entropy and model fit measures. *British
+Journal of Mathematical and Statistical Psychology*, *79*(2), 294–324.
+<https://doi.org/10.1111/bmsp.70029>
+
+</div>
+
 <div id="ref-Liu-Cole-Tran-etal-2024" class="csl-entry">
 
 Liu, Q., Cole, D., Tran, T., Quinn, M., McCauley, E., Diamond, G., &
@@ -1047,11 +1239,27 @@ high-risk youth: An application of a multilevel hidden Markov model.
 
 </div>
 
+<div id="ref-Liu-Gates-Ferrer-2024" class="csl-entry">
+
+Liu, S., Gates, K. M., & Ferrer, E. (2024). Homogeneity assumptions in
+the analysis of dynamic processes. *Multivariate Behavioral Research*,
+*59*(6), 1166–1176. <https://doi.org/10.1080/00273171.2023.2225172>
+
+</div>
+
 <div id="ref-Liu-Kuppens-Bringmann-2021" class="csl-entry">
 
 Liu, S., Kuppens, P., & Bringmann, L. (2021). On the use of empirical
 Bayes estimates as measures of individual traits. *Assessment*, *28*(3),
 845–857. <https://doi.org/10.1177/1073191119885019>
+
+</div>
+
+<div id="ref-Liu-Ou-Ferrer-2021" class="csl-entry">
+
+Liu, S., Ou, L., & Ferrer, E. (2021). Dynamic mixture modeling with
+<span class="nocase">dynr</span>. *Multivariate Behavioral Research*,
+*56*(6), 941–955. <https://doi.org/10.1080/00273171.2020.1794775>
 
 </div>
 
@@ -1104,6 +1312,15 @@ predictive accuracy. *Scientific Reports*, *11*(1).
 
 </div>
 
+<div id="ref-Ludtke-Robitzsch-Ulitzsch-2023" class="csl-entry">
+
+Lüdtke, O., Robitzsch, A., & Ulitzsch, E. (2023). A Bayesian approach to
+estimating reciprocal effects with the bivariate STARTS model.
+*Multivariate Behavioral Research*, *58*(3), 560–579.
+<https://doi.org/10.1080/00273171.2022.2039585>
+
+</div>
+
 <div id="ref-Luo-Zhang-Cao-etal-2023" class="csl-entry">
 
 Luo, J., Zhang, B., Cao, M., & Roberts, B. W. (2023). The stressful
@@ -1142,6 +1359,15 @@ alcohol use? A systematic review and modelling study.
 
 </div>
 
+<div id="ref-McGillycuddy-Warton-Popovic-etal-2025" class="csl-entry">
+
+McGillycuddy, M., Warton, D. I., Popovic, G., & Bolker, B. M. (2025).
+Parsimoniously fitting large multivariate random effects in
+<span class="nocase">glmmTMB</span>. *Journal of Statistical Software*,
+*112*(1). <https://doi.org/10.18637/jss.v112.i01>
+
+</div>
+
 <div id="ref-McKee-Russell-Mennis-etal-2020" class="csl-entry">
 
 McKee, K., Russell, M., Mennis, J., Mason, M., & Neale, M. (2020).
@@ -1157,6 +1383,15 @@ McKendrick, G., & Graziane, N. M. (2020). Drug-induced conditioned place
 preference and its practical use in substance use disorder research.
 *Frontiers in Behavioral Neuroscience*, *14*.
 <https://doi.org/10.3389/fnbeh.2020.582147>
+
+</div>
+
+<div id="ref-McNeish-Bauer-2022" class="csl-entry">
+
+McNeish, D., & Bauer, D. J. (2022). Reducing incidence of nonpositive
+definite covariance matrices in mixed effect models. *Multivariate
+Behavioral Research*, *57*(2-3), 318–340.
+<https://doi.org/10.1080/00273171.2020.1830019>
 
 </div>
 
@@ -1269,6 +1504,17 @@ Review*, *40*(7), 1112–1121. <https://doi.org/10.1111/dar.13215>
 
 </div>
 
+<div id="ref-Norton-Baranger-Young-etal-2023" class="csl-entry">
+
+Norton, S. A., Baranger, D. A. A., Young, E. S., Voss, M., Hansen, I.,
+Bondy, E., Rodrigues, M., Paul, S. E., Edershile, E., Hill, P. L.,
+Oltmanns, T. F., Simpson, J., & Bogdan, R. (2023). Reliability of
+diurnal salivary cortisol metrics: A meta-analysis and investigation in
+two independent samples. *Comprehensive Psychoneuroendocrinology*,
+*16*(2023), 100191. <https://doi.org/10.1016/j.cpnec.2023.100191>
+
+</div>
+
 <div id="ref-Nust-Eddelbuettel-Bennett-etal-2020" class="csl-entry">
 
 Nüst, D., Eddelbuettel, D., Bennett, D., Cannoodt, R., Clark, D.,
@@ -1351,6 +1597,16 @@ Mathematical and Statistical Psychology*, *76*(3), 462–490.
 
 </div>
 
+<div id="ref-Ouanes-Castelao-vonGunten-etal-2020" class="csl-entry">
+
+<span class="nocase">Ouanes, S., Castelao, E., von Gunten, A., Kuehner,
+C., Preisig, M., & Popp, J.</span> (2020). Salivary cortisol and
+five-year change in cognitive performance in non-demented elderly
+subjects: A population-based study. *Neurobiology of Aging*, *94*(2020),
+34–37. <https://doi.org/10.1016/j.neurobiolaging.2020.05.006>
+
+</div>
+
 <div id="ref-Park-Chow-Epskamp-etal-2024" class="csl-entry">
 
 Park, J. J., Chow, S.-M., Epskamp, S., & Molenaar, P. C. M. (2024).
@@ -1395,6 +1651,16 @@ Molenaar, P. C. M., & Chow, S.-M. (2025). Unsupervised model
 construction in continuous-time. *Structural Equation Modeling: A
 Multidisciplinary Journal*, *32*(3), 377–399.
 <https://doi.org/10.1080/10705511.2024.2429544>
+
+</div>
+
+<div id="ref-Pawel-Bartos-Siepe-etal-2026" class="csl-entry">
+
+Pawel, S., Bartoš, F., Siepe, B. S., & Lohmann, A. (2026). Handling
+missingness, failures, and non-convergence in simulation studies: A
+review of current practices and recommendations. *The American
+Statistician*, *80*(1), 31–48.
+<https://doi.org/10.1080/00031305.2025.2540002>
 
 </div>
 
@@ -1475,6 +1741,26 @@ distributions to aid interpretation. *Methods in Ecology and Evolution*,
 
 </div>
 
+<div id="ref-Prinzing-LeNguyen-Fredrickson-2023" class="csl-entry">
+
+Prinzing, M., Le Nguyen, K., & Fredrickson, B. L. (2023). Does shared
+positivity make life more meaningful? Perceived positivity resonance is
+uniquely associated with perceived meaning in life. *Journal of
+Personality and Social Psychology*, *125*(2), 345–366.
+<https://doi.org/10.1037/pspi0000418>
+
+</div>
+
+<div id="ref-Prinzing-VanCappellen-Fredrickson-2023" class="csl-entry">
+
+Prinzing, M., Van Cappellen, P., & Fredrickson, B. L. (2023). More than
+a momentary blip in the universe? Investigating the link between
+religiousness and perceived meaning in life. *Personality and Social
+Psychology Bulletin*, *49*(2), 180–196.
+<https://doi.org/10.1177/01461672211060136>
+
+</div>
+
 <div id="ref-Rackoff-Newman-2020" class="csl-entry">
 
 Rackoff, G. N., & Newman, M. G. (2020). Reduced positive affect on days
@@ -1500,6 +1786,16 @@ heteroskedasticity-consistent standard errors and the bootstrap for
 linear regression analysis available in SPSS: A tutorial. *Advances in
 Methods and Practices in Psychological Science*, *9*(1).
 <https://doi.org/10.1177/25152459251408046>
+
+</div>
+
+<div id="ref-Rast-Martin-Liu-etal-2022" class="csl-entry">
+
+Rast, P., Martin, S. R., Liu, S., & Williams, D. R. (2022). A new
+frontier for studying within-person variability: Bayesian multivariate
+generalized autoregressive conditional heteroskedasticity models.
+*Psychological Methods*, *27*(5), 856–873.
+<https://doi.org/10.1037/met0000357>
 
 </div>
 
@@ -1536,6 +1832,15 @@ autoregressive dynamics. *Psychological Methods*.
 (2020). Worse than measurement error: Consequences of inappropriate
 latent variable measurement models. *Psychological Methods*, *25*(1),
 30–45. <https://doi.org/10.1037/met0000220>
+
+</div>
+
+<div id="ref-Rice-Adair-Tepper-etal-2020" class="csl-entry">
+
+Rice, E. L., Adair, K. C., Tepper, S. J., & Fredrickson, B. L. (2020).
+Perceived social integration predicts future physical activity through
+positive affect and spontaneous thoughts. *Emotion*, *20*(6), 1074–1083.
+<https://doi.org/10.1037/emo0000616>
 
 </div>
 
@@ -1614,6 +1919,15 @@ Rohrer, J. M., Hünermund, P., Arslan, R. C., & Elson, M. (2022). That’s
 a lot to process! Pitfalls of popular path models. *Advances in Methods
 and Practices in Psychological Science*, *5*(2).
 <https://doi.org/10.1177/25152459221095827>
+
+</div>
+
+<div id="ref-Rose-2024" class="csl-entry">
+
+Rose, C. J. (2024). Multivariate random-effects meta-analysis for sparse
+data using <span class="nocase">smvmeta</span>. *The Stata Journal:
+Promoting Communications on Statistics and Stata*, *24*(2), 301–328.
+<https://doi.org/10.1177/1536867x241258008>
 
 </div>
 
@@ -1765,6 +2079,24 @@ style. *International Journal of Community Based Nursing & Midwifery*,
 
 </div>
 
+<div id="ref-Siepe-Bartos-Morris-etal-2024" class="csl-entry">
+
+Siepe, B. S., Bartoš, F., Morris, T. P., Boulesteix, A.-L., Heck, D. W.,
+& Pawel, S. (2024). Simulation studies for methodological research in
+psychology: A standardized template for planning, preregistration, and
+reporting. *Psychological Methods*. <https://doi.org/10.1037/met0000695>
+
+</div>
+
+<div id="ref-Siepe-Kloft-Zhang-etal-2025" class="csl-entry">
+
+Siepe, B. S., Kloft, M., Zhang, Y., Petersen, F., Bringmann, L. F., &
+Heck, D. W. (2025). *Using features of dynamic networks to guide
+treatment selection and outcome prediction: The central role of
+uncertainty*. PsyArXiv. <https://doi.org/10.31234/osf.io/2c8xf_v1>
+
+</div>
+
 <div id="ref-Sladekova-Poupa-Field-2026" class="csl-entry">
 
 Sladekova, M., Poupa, V., & Field, A. (2026). Sources of bias in general
@@ -1781,6 +2113,16 @@ Spinrad, T. L. (2022). Second-by-second infant and mother emotion
 regulation and coregulation processes. *Development and
 Psychopathology*, *34*(5), 1887–1900.
 <https://doi.org/10.1017/s0954579421000389>
+
+</div>
+
+<div id="ref-Sorjonen-Nilsonne-Ghaderi-etal-2026" class="csl-entry">
+
+Sorjonen, K., Nilsonne, G., Ghaderi, A., & Melin, B. (2026). Spurious
+effects in random-intercept cross-lagged panel models: Results from
+simulations and reanalyses of data on self-esteem and problematic eating
+behaviors used by Beckers et al. (2023). *PLOS One*, *21*(6), e0351302.
+<https://doi.org/10.1371/journal.pone.0351302>
 
 </div>
 
@@ -1819,6 +2161,15 @@ confidence interval formation. *Multivariate Behavioral Research*,
 
 </div>
 
+<div id="ref-Tsui-Richards-SinghManoux-etal-2020" class="csl-entry">
+
+Tsui, A., Richards, M., Singh-Manoux, A., Udeh-Momoh, C., & Davis, D.
+(2020). Longitudinal associations between diurnal cortisol variation and
+later-life cognitive impairment. *Neurology*, *94*(2).
+<https://doi.org/10.1212/wnl.0000000000008729>
+
+</div>
+
 <div id="ref-Usami-2021" class="csl-entry">
 
 Usami, S. (2021). On the differences between general cross-lagged panel
@@ -1835,6 +2186,13 @@ Usami, S. (2023). Within-person variability score-based causal
 inference: A two-step estimation for joint effects of time-varying
 treatments. *Psychometrika*, *88*(4), 1466–1494.
 <https://doi.org/10.1007/s11336-022-09879-1>
+
+</div>
+
+<div id="ref-Usami-2026" class="csl-entry">
+
+Usami, S. (2026). *Matrix decomposition-based approach to estimate the
+STARTS model*. <https://doi.org/10.48550/arXiv.2601.01163>
 
 </div>
 
@@ -2012,6 +2370,16 @@ Yuan, K.-H., & Zhang, Z. (2024). Modeling data with measurement errors
 but without predefined metrics: Fact versus fallacy. *Journal of
 Behavioral Data Science*, *4*(2), 1–28.
 <https://doi.org/10.35566/jbds/yuan>
+
+</div>
+
+<div id="ref-Zainal-Noble-2026" class="csl-entry">
+
+Zainal, N. H., & Noble, S. (2026). Blunted diurnal cortisol slope as a
+risk marker for 9-year executive function decline: Amplification by
+daily stress and worry severity. *The Journals of Gerontology, Series B:
+Psychological Sciences and Social Sciences*, *81*(11).
+<https://doi.org/10.1093/geronb/gbag178>
 
 </div>
 
