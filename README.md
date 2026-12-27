@@ -1,7 +1,7 @@
 lib-2020-2029-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-24 02:05:01
+2026-12-27 05:01:13
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -1730,6 +1730,15 @@ Research*, *58*(6), 1183–1186.
 
 </div>
 
+<div id="ref-Philipps-Hejblum-Prague-etal-2021" class="csl-entry">
+
+Philipps, V., Hejblum, B. P., Prague, M., Commenges, D., & Proust-Lima,
+C. (2021). Robust and efficient optimization using a Marquardt-Levenberg
+algorithm with R package <span class="nocase">marqLevAlg</span>. *The R
+Journal*, *13*(2), 365–379. <https://doi.org/10.32614/rj-2021-089>
+
+</div>
+
 <div id="ref-Pick-Kasper-Allegue-etal-2023" class="csl-entry">
 
 Pick, J. L., Kasper, C., Allegue, H., Dingemanse, N. J., Dochtermann, N.
@@ -2361,6 +2370,15 @@ You, D., Hunter, M. D., Chen, M., & Chow, S.-M. (2020). A diagnostic
 procedure for detecting outliers in linear state-space models.
 *Multivariate Behavioral Research*, *55*(2), 231–255.
 <https://doi.org/10.1080/00273171.2019.1627659>
+
+</div>
+
+<div id="ref-Yuan-Ling-Zhang-2024" class="csl-entry">
+
+Yuan, K.-H., Ling, L., & Zhang, Z. (2024). Scale-invariance,
+equivariance and dependency of structural equation models. *Structural
+Equation Modeling: A Multidisciplinary Journal*, *31*(6), 1027–1042.
+<https://doi.org/10.1080/10705511.2024.2353168>
 
 </div>
 
