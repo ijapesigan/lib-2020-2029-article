@@ -1,7 +1,7 @@
 lib-2020-2029-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-27 05:06:02
+2026-12-29 05:49:29
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -183,6 +183,15 @@ model. *Biometrics*, *77*(4), 1342–1354.
 
 Bei, X., & Navjeevan, M. (2026). *Inference under first-order
 degeneracy*. <https://doi.org/10.48550/arXiv.2602.07377>
+
+</div>
+
+<div id="ref-Belov-Ludtke-Ulitzsch-2026" class="csl-entry">
+
+Belov, D., Lüdtke, O., & Ulitzsch, E. (2026). Statistical inference
+regularized with neural networks and its application in psychometrics.
+*British Journal of Mathematical and Statistical Psychology*.
+<https://doi.org/10.1111/bmsp.70082>
 
 </div>
 
@@ -520,6 +529,14 @@ Bulletin*, *149*(1-2), 1–24. <https://doi.org/10.1037/bul0000387>
 
 </div>
 
+<div id="ref-Dormann-Guthier-Cortina-2020" class="csl-entry">
+
+Dormann, C., Guthier, C., & Cortina, J. M. (2020). Introducing
+continuous time meta-analysis (CoTiMA). *Organizational Research
+Methods*, *23*(4), 620–650. <https://doi.org/10.1177/1094428119847277>
+
+</div>
+
 <div id="ref-Dou-Ariens-Ceulemans-etal-2026" class="csl-entry">
 
 Dou, Z., Ariens, S., Ceulemans, E., & Lafit, G. (2026). Unravelling the
@@ -766,6 +783,14 @@ Hamaker, E. L. (2025). Analysis of intensive longitudinal data: Putting
 psychological processes in perspective. *Annual Review of Clinical
 Psychology*, *21*(1), 379–405.
 <https://doi.org/10.1146/annurev-clinpsy-081423-022947>
+
+</div>
+
+<div id="ref-Hamaker-2026" class="csl-entry">
+
+Hamaker, E. L. (2026). The within-between dispute in cross-lagged panel
+research and how to move forward. *Psychological Methods*, *31*(1),
+56–76. <https://doi.org/10.1037/met0000600>
 
 </div>
 
@@ -1079,6 +1104,18 @@ interventions: The role of individual differences in self-compassion.
 
 </div>
 
+<div id="ref-Lafit-Adolf-Dejonckheere-etal-2021" class="csl-entry">
+
+Lafit, G., Adolf, J. K., Dejonckheere, E., Myin-Germeys, I.,
+Viechtbauer, W., & Ceulemans, E. (2021). Selection of the number of
+participants in intensive longitudinal studies: A user-friendly Shiny
+app and tutorial for performing power analysis in multilevel regression
+models that account for temporal dependencies. *Advances in Methods and
+Practices in Psychological Science*, *4*(1), 2515245920978738.
+<https://doi.org/10.1177/2515245920978738>
+
+</div>
+
 <div id="ref-Lai-2021" class="csl-entry">
 
 Lai, M. H. C. (2021). Composite reliability of multilevel data: It’s
@@ -1312,6 +1349,23 @@ predictive accuracy. *Scientific Reports*, *11*(1).
 
 </div>
 
+<div id="ref-Lucas-2023" class="csl-entry">
+
+Lucas, R. E. (2023). Why the cross-lagged panel model is almost never
+the right choice. *Advances in Methods and Practices in Psychological
+Science*, *6*(1), 25152459231158378.
+<https://doi.org/10.1177/25152459231158378>
+
+</div>
+
+<div id="ref-Ludtke-Robitzsch-2021" class="csl-entry">
+
+Lüdtke, O., & Robitzsch, A. (2021). *A critique of the random intercept
+cross-lagged panel model*. PsyArXiv.
+<https://doi.org/10.31234/osf.io/6f85c>
+
+</div>
+
 <div id="ref-Ludtke-Robitzsch-Ulitzsch-2023" class="csl-entry">
 
 Lüdtke, O., Robitzsch, A., & Ulitzsch, E. (2023). A Bayesian approach to
@@ -1337,6 +1391,15 @@ Emotional (in)stability: Neuroticism is associated with increased
 variability in negative emotion after all. *Proceedings of the National
 Academy of Sciences*, *120*(23).
 <https://doi.org/10.1073/pnas.2212154120>
+
+</div>
+
+<div id="ref-Maggs-Staff-Mongilio-etal-2024" class="csl-entry">
+
+Maggs, J. L., Staff, J., Mongilio, J. M., Miller, S. E., Vuolo, M., &
+Kelly, B. C. (2024). Risk factors for e-cigarette ban relaxation in
+homes with adolescents. *Journal of Adolescent Health*, *75*(5),
+766–771. <https://doi.org/10.1016/j.jadohealth.2024.05.006>
 
 </div>
 
@@ -1468,11 +1531,38 @@ Multidisciplinary Journal*, *28*(4), 638–648.
 
 </div>
 
+<div id="ref-Mulder-Voelkle-Hamaker-2026" class="csl-entry">
+
+Mulder, J. D., Voelkle, M. C., & Hamaker, E. L. (2026). The problem of
+temporal misalignment in longitudinal causal research. *Multivariate
+Behavioral Research*. <https://doi.org/10.1080/00273171.2026.2720347>
+
+</div>
+
+<div id="ref-Murayama-Gfrorer-2025" class="csl-entry">
+
+Murayama, K., & Gfrörer, T. (2025). Thinking clearly about
+time-invariant confounders in cross-lagged panel models: A guide for
+choosing a statistical model from a causal inference perspective.
+*Psychological Methods*, *30*(6), 1311–1325.
+<https://doi.org/10.1037/met0000647>
+
+</div>
+
 <div id="ref-Muthen-Asparouhov-2022" class="csl-entry">
 
 Muthén, B. O., & Asparouhov, T. (2022). Latent transition analysis with
 random intercepts (RI-LTA). *Psychological Methods*, *27*(1), 1–16.
 <https://doi.org/10.1037/met0000370>
+
+</div>
+
+<div id="ref-Muthen-Asparouhov-2024" class="csl-entry">
+
+Muthén, B., & Asparouhov, T. (2024). Can cross-lagged panel modeling be
+relied on to establish cross-lagged effects? The case of contemporaneous
+and reciprocal effects. *Psychological Methods*.
+<https://doi.org/10.1037/met0000661>
 
 </div>
 
@@ -1523,6 +1613,14 @@ S., Marwick, B., Nolis, H., Nolis, J., Ooi, H., Ram, K., Ross, N.,
 Shepherd, L., Sólymos, P., … Xiao, N. (2020). The Rockerverse: Packages
 and applications for containerisation with R. *The R Journal*, *12*(1),
 437. <https://doi.org/10.32614/rj-2020-007>
+
+</div>
+
+<div id="ref-Oberauer-2022" class="csl-entry">
+
+Oberauer, K. (2022). The importance of random slopes in mixed models for
+Bayesian hypothesis testing. *Psychological Science*, *33*(4), 648–665.
+<https://doi.org/10.1177/09567976211046884>
 
 </div>
 
@@ -1894,6 +1992,16 @@ alcohol sensors. *Psychology of Addictive Behaviors*, *38*(3), 334–346.
 
 </div>
 
+<div id="ref-Rijnhart-Lamp-Valente-etal-2021" class="csl-entry">
+
+Rijnhart, J. J. M., Lamp, S. J., Valente, M. J., MacKinnon, D. P.,
+Twisk, J. W. R., & Heymans, M. W. (2021). Mediation analysis methods
+used in observational research: A scoping review and recommendations.
+*BMC Medical Research Methodology*, *21*(1), 226.
+<https://doi.org/10.1186/s12874-021-01426-3>
+
+</div>
+
 <div id="ref-Ringwald-Nielsen-Mostajabi-etal-2024" class="csl-entry">
 
 <span class="nocase">Ringwald, W. R., Nielsen, S. R., Mostajabi, J.,
@@ -2035,6 +2143,15 @@ approach to network analysis and centrality. *Psychometrika*, *87*(1),
 
 </div>
 
+<div id="ref-Savalei-Brace-Fouladi-2024" class="csl-entry">
+
+Savalei, V., Brace, J. C., & Fouladi, R. T. (2024). We need to change
+how we compute RMSEA for nested model comparisons in structural equation
+modeling. *Psychological Methods*, *29*(3), 480–493.
+<https://doi.org/10.1037/met0000537>
+
+</div>
+
 <div id="ref-Savalei-Rosseel-2022" class="csl-entry">
 
 Savalei, V., & Rosseel, Y. (2022). Computational options for standard
@@ -2068,6 +2185,15 @@ Schurz, H. (2024). A brief review on stability investigations of
 numerical methods for systems of stochastic differential equations.
 *Networks and Heterogeneous Media*, *19*(1), 355–383.
 <https://doi.org/10.3934/nhm.2024016>
+
+</div>
+
+<div id="ref-Scott-2021" class="csl-entry">
+
+Scott, P. W. (2021). Accounting for time-varying inter-individual
+differences in trajectories when assessing cross-lagged models.
+*Structural Equation Modeling: A Multidisciplinary Journal*, *28*(3),
+365–375. <https://doi.org/10.1080/10705511.2020.1819815>
 
 </div>
 
@@ -2135,6 +2261,23 @@ behaviors used by Beckers et al. (2023). *PLOS One*, *21*(6), e0351302.
 
 </div>
 
+<div id="ref-Stadtbaeumer-Kreissl-Mayer-2024" class="csl-entry">
+
+Stadtbaeumer, N., Kreissl, S., & Mayer, A. (2024). Comparing revised
+latent state–trait models including autoregressive effects.
+*Psychological Methods*, *29*(1), 155–168.
+<https://doi.org/10.1037/met0000523>
+
+</div>
+
+<div id="ref-Sui-Tipton-2026" class="csl-entry">
+
+Sui, D., & Tipton, E. (2026). *Meta-analysis without normality:
+Estimating the true effect distribution with penalized Gaussian
+mixtures*. <https://doi.org/10.48550/arXiv.2604.27887>
+
+</div>
+
 <div id="ref-Sun-Chang-Yang-etal-2026" class="csl-entry">
 
 Sun, R. W., Chang, F., Yang, W., Cheung, S. F., & Cheung, S.-H. (2026).
@@ -2167,6 +2310,15 @@ Tofighi, D., & Kelley, K. (2020b). Indirect effects in sequential
 mediation models: Evaluating methods for hypothesis testing and
 confidence interval formation. *Multivariate Behavioral Research*,
 *55*(2), 188–210. <https://doi.org/10.1080/00273171.2019.1618545>
+
+</div>
+
+<div id="ref-Tseng-2024" class="csl-entry">
+
+Tseng, M.-C. (2024). Fitting cross-lagged panel models with the residual
+structural equations approach. *Structural Equation Modeling: A
+Multidisciplinary Journal*, *31*(5), 923–931.
+<https://doi.org/10.1080/10705511.2023.2296862>
 
 </div>
 
@@ -2391,6 +2543,16 @@ Behavioral Data Science*, *4*(2), 1–28.
 
 </div>
 
+<div id="ref-Yuan-Zhang-2025" class="csl-entry">
+
+Yuan, K.-H., & Zhang, Z. (2025). Parameterizing the LISREL model as a
+correlation structure model for more efficient parameter estimates and
+more powerful statistical tests. *Structural Equation Modeling: A
+Multidisciplinary Journal*, *32*(3), 475–497.
+<https://doi.org/10.1080/10705511.2025.2450323>
+
+</div>
+
 <div id="ref-Zainal-Noble-2026" class="csl-entry">
 
 Zainal, N. H., & Noble, S. (2026). Blunted diurnal cortisol slope as a
@@ -2426,6 +2588,23 @@ Zhang, M. X., Ku, L., Wu, A. M. S., Yu, S. M., & Pesigan, I. J. A.
 among Chinese university students: The mediating role of drinking
 motivations. *Substance Use & Misuse*, *55*(1), 156–166.
 <https://doi.org/10.1080/10826084.2019.1658784>
+
+</div>
+
+<div id="ref-Zhang-Yang-2020" class="csl-entry">
+
+Zhang, Q., & Yang, Y. (2020). Autoregressive mediation models using
+composite scores and latent variables: Comparisons and recommendations.
+*Psychological Methods*, *25*(4), 472–495.
+<https://doi.org/10.1037/met0000251>
+
+</div>
+
+<div id="ref-Zhang-Savalei-2023" class="csl-entry">
+
+Zhang, X., & Savalei, V. (2023). New computations for RMSEA and CFI
+following FIML and TS estimation with missing data. *Psychological
+Methods*, *28*(2), 263–283. <https://doi.org/10.1037/met0000445>
 
 </div>
 
